@@ -8,404 +8,269 @@
 <meta name="description" content="zweitblick prüft Apps und Websites, die mit KI gebaut wurden – persönlich geprüft von einem Security-Experten.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z' stroke='%230F1B3D'/%3E%3Cpath d='m9 12 2 2 4-4' stroke='%2316A34A'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&amp;family=Inter:wght@400;500;600&amp;family=Caveat:wght@500&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,500;9..40,700&amp;family=Inter:wght@400;500;600&amp;family=Caveat:wght@600&amp;display=swap" rel="stylesheet">
 <style>
 body{margin:0}
 *,*::before,*::after{box-sizing:border-box}
-a{color:#15803D}a:hover{color:#166534}
-.w{max-width:1180px;margin:0 auto;padding:0 28px;box-sizing:border-box}
-.hd{font-family:'Plus Jakarta Sans',Inter,system-ui,sans-serif;letter-spacing:-0.02em;color:#0F1B3D}
+a{color:#0F7A4E}a:hover{color:#0B5E3C}
+.w{max-width:1160px;margin:0 auto;padding:0 28px}
+.hd{font-family:'DM Sans',Inter,system-ui,sans-serif;letter-spacing:-0.025em;color:#0B1B2B}
+.lbl{font-size:13px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase}
 .ck{list-style:none;margin:0;padding:0}
-.ck li{position:relative;padding-left:30px;margin:0 0 12px;line-height:1.45}
-.ck li::before{content:"";position:absolute;left:0;top:0;width:20px;height:20px;border-radius:50%;background:#16A34A}
-.ck li::after{content:"";position:absolute;left:6px;top:5px;width:8px;height:4px;border-left:2px solid #FFFFFF;border-bottom:2px solid #FFFFFF;transform:rotate(-45deg)}
-.ic{color:#2563EB}
-@media (max-width: 760px){.nl,.ar{display:none}}
+.ck li{position:relative;padding-left:28px;margin:0 0 12px;line-height:1.5}
+.ck li::before{content:"";position:absolute;left:2px;top:7px;width:11px;height:6px;border-left:2px solid #0F7A4E;border-bottom:2px solid #0F7A4E;transform:rotate(-45deg)}
+summary{list-style:none;cursor:pointer}
+summary::-webkit-details-marker{display:none}
+details[open] .chev{transform:rotate(180deg)}
+@media (max-width: 760px){.nl{display:none}}
 </style>
 <style>html{scroll-behavior:smooth}</style>
 </head>
 <body>
-<div style="font-family: Inter, system-ui, sans-serif; color: #344054; background: #FFFFFF">
+<div style="font-family: Inter, system-ui, sans-serif; color: #3B4754; background: #FFFFFF">
 
-<header style="border-bottom: 1px solid #EEF0F4">
-<div class="w" style="display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; padding-top: 16px; padding-bottom: 16px">
-<a href="#top" style="display: inline-flex; align-items: center; gap: 8px; text-decoration: none">
-<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke="#0F1B3D"></path><path d="m9 12 2 2 4-4" stroke="#16A34A"></path></svg>
-<span class="hd" style="font-size: 26px; font-weight: 800">zweit<span style="color: #16A34A">blick</span></span>
+<header style="border-bottom: 1px solid #E6E8EB">
+<div class="w" style="display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; padding-top: 18px; padding-bottom: 18px">
+<a href="#top" style="display: inline-flex; align-items: center; gap: 10px; text-decoration: none">
+<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke="#0B1B2B"></path><path d="m9 12 2 2 4-4" stroke="#0F7A4E"></path></svg>
+<span class="hd" style="font-size: 24px; font-weight: 700">zweitblick</span>
 </a>
-<nav style="display: flex; gap: 28px; flex-wrap: wrap; align-items: center; font-size: 15px; font-weight: 500">
-<a class="nl" href="#leistungen" style="color: #0F1B3D; text-decoration: none">Leistungen</a>
-<a class="nl" href="#ablauf" style="color: #0F1B3D; text-decoration: none">So funktioniert's</a>
-<a class="nl" href="#fuer-wen" style="color: #0F1B3D; text-decoration: none">Für wen</a>
-<a class="nl" href="#preise" style="color: #0F1B3D; text-decoration: none">Preise</a>
-<a class="nl" href="#ueber-uns" style="color: #0F1B3D; text-decoration: none">Über uns</a>
-<a class="nl" href="#faq" style="color: #0F1B3D; text-decoration: none">FAQ</a>
-<a href="#preise" style="background: #15803D; color: #FFFFFF; text-decoration: none; padding: 0 20px; min-height: 46px; border-radius: 10px; font-weight: 600; display: inline-flex; align-items: center; gap: 8px">App prüfen lassen <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a>
+<nav style="display: flex; gap: 30px; flex-wrap: wrap; align-items: center; font-size: 15px; font-weight: 500">
+<a class="nl" href="#ablauf" style="color: #0B1B2B; text-decoration: none">Ablauf</a>
+<a class="nl" href="#preise" style="color: #0B1B2B; text-decoration: none">Preise</a>
+<a class="nl" href="#ueber-mich" style="color: #0B1B2B; text-decoration: none">Über mich</a>
+<a class="nl" href="#faq" style="color: #0B1B2B; text-decoration: none">FAQ</a>
+<a href="#preise" style="background: #0F7A4E; color: #FFFFFF; text-decoration: none; padding: 0 20px; min-height: 46px; border-radius: 8px; font-weight: 600; display: inline-flex; align-items: center">Prüfung buchen</a>
 </nav>
 </div>
 </header>
 
-<section id="top" style="padding: 72px 0 64px">
-<div class="w" style="display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
-<div style="flex: 1 1 540px; min-width: 0">
-<h1 class="hd" style="margin: 0; font-size: clamp(36px, 3.8vw, 52px); line-height: 1.08; font-weight: 800; text-wrap: balance">Prüfe deine KI-App,<span style="display: block; color: #15803D; text-wrap: balance">bevor es ein Hacker tut.</span></h1>
-<p style="margin: 22px 0 0; font-size: 19px; line-height: 1.6; color: #475467; max-width: 560px">zweitblick prüft Apps und Websites, die mit KI gebaut wurden – ehrlich, verständlich und von einem echten Experten. Für Gründer, Agenturen und Firmen mit eigenen Tools.</p>
-<div style="display: flex; gap: 14px; flex-wrap: wrap; margin-top: 32px">
-<a href="#preise" style="background: #15803D; color: #FFFFFF; text-decoration: none; padding: 0 26px; min-height: 54px; border-radius: 10px; font-weight: 600; font-size: 16px; display: inline-flex; align-items: center; gap: 10px">Quick-Check für 990 € <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a>
-<a href="#preise" style="border: 1.5px solid #D0D5DD; color: #0F1B3D; text-decoration: none; padding: 0 26px; min-height: 54px; border-radius: 10px; font-weight: 600; font-size: 16px; display: inline-flex; align-items: center; box-sizing: border-box">Audit ab 3.900 €</a>
+<section id="top" style="padding: 88px 0 80px">
+<div class="w" style="display: flex; flex-wrap: wrap; gap: 64px; align-items: center">
+<div style="flex: 1 1 560px; min-width: 0">
+<p class="lbl" style="margin: 0 0 22px; color: #0F7A4E">Sicherheitsprüfung für KI-gebaute Apps</p>
+<h1 class="hd" style="margin: 0; font-size: clamp(38px, 4.4vw, 60px); line-height: 1.06; font-weight: 700; text-wrap: balance">Ich prüfe deine <span style="white-space: nowrap">KI-App,</span> bevor echte Nutzer kommen.</h1>
+<p style="margin: 26px 0 0; font-size: 19px; line-height: 1.65; max-width: 580px">Mit Lovable, Cursor oder Bolt steht eine App in wenigen Tagen. Ob Logins, Kundendaten und Zahlungen dabei sicher sind, prüfen diese Tools nicht. Genau das mache ich, bevor deine App live geht.</p>
+<div style="display: flex; gap: 14px; flex-wrap: wrap; margin-top: 36px">
+<a href="#preise" style="background: #0F7A4E; color: #FFFFFF; text-decoration: none; padding: 0 26px; min-height: 54px; border-radius: 8px; font-weight: 600; font-size: 16px; display: inline-flex; align-items: center">Quick-Check für 990 €</a>
+<a href="#ablauf" style="border: 1.5px solid #CDD2D8; color: #0B1B2B; text-decoration: none; padding: 0 26px; min-height: 54px; border-radius: 8px; font-weight: 600; font-size: 16px; display: inline-flex; align-items: center">So läuft die Prüfung ab</a>
 </div>
-<div style="display: flex; align-items: center; gap: 12px; margin-top: 28px">
-<span class="hd" style="flex: none; width: 40px; height: 40px; border-radius: 50%; background: #EFF4FF; color: #2563EB; font-size: 14px; font-weight: 700; display: flex; align-items: center; justify-content: center">HH</span>
-<span style="font-size: 14px; line-height: 1.45; color: #475467">Persönlich geprüft von <strong style="color: #0F1B3D">Holger Hoppen</strong><br>18 Jahre BSI, über 20 Jahre Cybersecurity</span>
-</div>
+<a href="#ueber-mich" style="display: inline-flex; align-items: center; gap: 14px; margin-top: 40px; text-decoration: none">
+<span class="hd" style="flex: none; width: 48px; height: 48px; border-radius: 50%; background: #0B1B2B; color: #FFFFFF; font-size: 16px; font-weight: 700; display: flex; align-items: center; justify-content: center">HH</span>
+<span style="font-size: 15px; line-height: 1.45; color: #5B6673"><strong style="color: #0B1B2B; font-weight: 600">Holger Hoppen</strong>, Gründer von zweitblick<br>18 Jahre BSI, davon als Leiter von drei Referaten</span>
+</a>
 </div>
 
-<div style="flex: 1 1 520px; min-width: 0">
-<div style="display: flex; align-items: center; gap: 14px; flex-wrap: wrap">
-<div style="flex: 1 1 280px; min-width: 0; background: #FFFFFF; border: 1px solid #E4E7EC; border-radius: 18px; box-shadow: 0 24px 48px rgba(15,27,61,0.10); padding: 18px">
-<div style="display: flex; justify-content: space-between; align-items: center; padding-bottom: 14px; border-bottom: 1px solid #F2F4F7">
-<span style="display: inline-flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 600; color: #0F1B3D"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke="#0F1B3D"></path><path d="m9 12 2 2 4-4" stroke="#16A34A"></path></svg>Neue Prüfung</span>
-<span style="font-size: 18px; color: #98A2B3; letter-spacing: 2px" aria-hidden="true">···</span>
+<div style="flex: 1 1 400px; min-width: 0">
+<div style="background: #FFFFFF; border: 1px solid #E6E8EB; border-radius: 16px; padding: 30px; box-shadow: 0 30px 60px rgba(11,27,43,0.10)">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px">
+<span class="lbl" style="color: #0B1B2B">Prüfbericht</span>
+<span style="font-size: 13px; color: #5B6673">Beispiel</span>
 </div>
-<div style="display: flex; flex-direction: column; gap: 12px; padding: 16px 0">
-<div style="align-self: flex-start; max-width: 85%; background: #F2F4F7; border-radius: 12px 12px 12px 4px; padding: 10px 12px; font-size: 13px; line-height: 1.45; color: #344054">Wo finden wir deine App? Schick uns den Link oder dein Repository.</div>
-<div style="align-self: flex-end; max-width: 85%; background: #ECFDF3; border: 1px solid #ABEFC6; border-radius: 12px 12px 4px 12px; padding: 10px 12px; font-size: 13px; line-height: 1.45; color: #344054">github.com/meine-app – gebaut mit Lovable, mit Login und Zahlungen.</div>
-<div style="align-self: flex-start; background: #F2F4F7; border-radius: 12px; padding: 10px 14px; display: flex; gap: 5px" aria-hidden="true"><span style="width: 6px; height: 6px; border-radius: 50%; background: #98A2B3"></span><span style="width: 6px; height: 6px; border-radius: 50%; background: #98A2B3"></span><span style="width: 6px; height: 6px; border-radius: 50%; background: #98A2B3"></span></div>
+<div style="margin-top: 14px; padding-bottom: 20px; border-bottom: 1px solid #E6E8EB">
+<div style="font-size: 17px; font-weight: 600; color: #0B1B2B">shop.meine-app.de</div>
+<div style="font-size: 14px; color: #5B6673; margin-top: 2px">Quick-Check, abgeschlossen am 12.11.2026</div>
 </div>
-<div style="display: flex; gap: 8px; align-items: center">
-<label for="hero-msg" style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Nachricht</label>
-<input id="hero-msg" type="text" placeholder="Nachricht eingeben …" style="flex: 1 1 auto; min-width: 0; height: 40px; border: 1px solid #E4E7EC; border-radius: 10px; padding: 0 12px; font: inherit; font-size: 13px; box-sizing: border-box">
-<button type="button" aria-label="Senden" style="flex: none; width: 40px; height: 40px; border: 0; border-radius: 10px; background: #15803D; color: #FFFFFF; display: flex; align-items: center; justify-content: center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"></path><path d="M22 2 11 13"></path></svg></button>
+<div style="padding: 22px 0; border-bottom: 1px solid #E6E8EB">
+<div style="font-size: 13px; color: #5B6673">Urteil</div>
+<div style="display: flex; align-items: center; gap: 14px; margin-top: 8px"><span style="flex: none; width: 16px; height: 16px; border-radius: 4px; background: #F5A524"></span><span class="hd" style="font-size: 44px; font-weight: 700; line-height: 1">FIX</span></div>
+<p style="margin: 12px 0 0; font-size: 15px; line-height: 1.55">Drei Punkte vor dem Launch beheben. Danach spricht nichts gegen den Start.</p>
+</div>
+<div style="display: flex; gap: 10px; padding: 20px 0; border-bottom: 1px solid #E6E8EB; font-size: 14px">
+<div style="flex: 1 1 0; background: #FDECEC; border-radius: 8px; padding: 12px"><div class="hd" style="font-size: 24px; font-weight: 700; color: #B42318">1</div><div style="color: #7A271A; margin-top: 2px">kritisch</div></div>
+<div style="flex: 1 1 0; background: #FEF4E2; border-radius: 8px; padding: 12px"><div class="hd" style="font-size: 24px; font-weight: 700; color: #93370D">2</div><div style="color: #7A2E0E; margin-top: 2px">hoch</div></div>
+<div style="flex: 1 1 0; background: #F1F3F5; border-radius: 8px; padding: 12px"><div class="hd" style="font-size: 24px; font-weight: 700; color: #344054">4</div><div style="color: #344054; margin-top: 2px">gering</div></div>
+</div>
+<div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 12px; padding-top: 18px">
+<div style="font-size: 13px; line-height: 1.5; color: #5B6673">Geprüft und freigegeben<br>Zu jedem Befund liegt eine Anleitung bei.</div>
+<div style="font-family: Caveat, cursive; font-size: 30px; font-weight: 600; color: #0B1B2B; line-height: 1; white-space: nowrap; transform: rotate(-4deg)">H. Hoppen</div>
 </div>
 </div>
-<svg class="ar" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#475467" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
-<div style="flex: 0 0 156px; min-width: 0; background: #FFFFFF; border: 1px solid #E4E7EC; border-radius: 18px; box-shadow: 0 24px 48px rgba(15,27,61,0.10); padding: 16px; display: flex; flex-direction: column; gap: 10px">
-<span style="display: inline-flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 600; color: #0F1B3D; padding: 4px 4px 6px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0F1B3D" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 20v-6"></path><path d="M12 20V8"></path><path d="M18 20V4"></path></svg>Unser Urteil</span>
-<div style="display: flex; align-items: center; gap: 10px; background: #ECFDF3; border-radius: 10px; padding: 10px 12px"><span style="flex: none; width: 24px; height: 24px; border-radius: 50%; background: #16A34A; display: flex; align-items: center; justify-content: center"><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 6.2l2.2 2.2 4.8-5" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span class="hd" style="font-size: 15px; font-weight: 800">GO</span></div>
-<div style="display: flex; align-items: center; gap: 10px; background: #FFFAEB; border-radius: 10px; padding: 10px 12px"><span style="flex: none; width: 24px; height: 24px; border-radius: 50%; background: #F79009; display: flex; align-items: center; justify-content: center"><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 6h6" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"></path></svg></span><span class="hd" style="font-size: 15px; font-weight: 800">FIX</span></div>
-<div style="display: flex; align-items: center; gap: 10px; background: #FEF3F2; border-radius: 10px; padding: 10px 12px"><span style="flex: none; width: 24px; height: 24px; border-radius: 50%; background: #D92D20; display: flex; align-items: center; justify-content: center"><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.5 3.5l5 5M8.5 3.5l-5 5" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"></path></svg></span><span class="hd" style="font-size: 15px; font-weight: 800">STOP</span></div>
-</div>
-</div>
-<p style="margin: 18px 12px 0 0; text-align: right; font-family: Caveat, cursive; font-size: 24px; color: #475467; transform: rotate(-3deg)">Von deiner App zum klaren Urteil.</p>
 </div>
 </div>
 </section>
 
-<section id="leistungen" style="background: #F5F8FC; padding: 28px 0">
-<div class="w" style="display: flex; flex-wrap: wrap; gap: 24px 32px; justify-content: space-between">
-<div style="flex: 1 1 220px; display: flex; align-items: center; gap: 14px"><svg width="30" height="30" viewBox="0 0 24 24" fill="#16A34A" stroke="#16A34A" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><path d="m9 12 2 2 4-4" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"></path></svg><span style="font-size: 15px; font-weight: 600; color: #0F1B3D; line-height: 1.35">Klares Urteil statt Fachchinesisch</span></div>
-<div style="flex: 1 1 220px; display: flex; align-items: center; gap: 14px"><svg width="30" height="30" viewBox="0 0 24 24" fill="#FDB022" stroke="#F79009" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"></path></svg><span style="font-size: 15px; font-weight: 600; color: #0F1B3D; line-height: 1.35">Ideal kurz vor dem Launch</span></div>
-<div style="flex: 1 1 220px; display: flex; align-items: center; gap: 14px"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#16A34A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="m16 18 6-6-6-6"></path><path d="m8 6-6 6 6 6"></path></svg><span style="font-size: 15px; font-weight: 600; color: #0F1B3D; line-height: 1.35">Für Cursor, Lovable,<br>Bolt &amp; Co.</span></div>
-<div style="flex: 1 1 220px; display: flex; align-items: center; gap: 14px"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#2563EB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="m16 11 2 2 4-4"></path></svg><span style="font-size: 15px; font-weight: 600; color: #0F1B3D; line-height: 1.35">Persönlich geprüft,<br>nicht per Bot</span></div>
+<section style="border-top: 1px solid #E6E8EB; border-bottom: 1px solid #E6E8EB">
+<div class="w" style="display: flex; flex-wrap: wrap; column-gap: 48px">
+<div style="flex: 1 1 220px; padding: 30px 0"><div class="hd" style="font-size: 34px; font-weight: 700">18 Jahre</div><div style="font-size: 15px; color: #5B6673; margin-top: 4px">beim BSI, dem Bundesamt für Sicherheit in der Informationstechnik</div></div>
+<div style="flex: 1 1 220px; padding: 30px 0"><div class="hd" style="font-size: 34px; font-weight: 700">3 Referate</div><div style="font-size: 15px; color: #5B6673; margin-top: 4px">im BSI geleitet, darunter das Nationale IT-Lagezentrum</div></div>
+<div style="flex: 1 1 220px; padding: 30px 0"><div class="hd" style="font-size: 34px; font-weight: 700">20+ Jahre</div><div style="font-size: 15px; color: #5B6673; margin-top: 4px">Erfahrung in der IT-Sicherheit, vom Amt bis zum Konzern</div></div>
+<div style="flex: 1 1 220px; padding: 30px 0"><div class="hd" style="font-size: 34px; font-weight: 700">Persönlich</div><div style="font-size: 15px; color: #5B6673; margin-top: 4px">Jedes Urteil prüfe und unterschreibe ich selbst</div></div>
 </div>
 </section>
 
-<section id="risiken" style="background: #0B1220; color: #FFFFFF; padding: 96px 0">
+<section id="risiken" style="background: #0B1B2B; color: #C5CED8; padding: 104px 0">
 <div class="w">
-<div style="display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
-<div style="flex: 1 1 500px; min-width: 0">
-<span style="display: inline-flex; align-items: center; gap: 8px; background: #2A1517; color: #FDA29B; font-size: 13px; font-weight: 600; padding: 6px 12px; border-radius: 999px"><span style="width: 8px; height: 8px; border-radius: 50%; background: #F04438"></span>Was passiert, wenn's passiert</span>
-<h2 class="hd" style="margin: 20px 0 0; color: #FFFFFF; font-size: clamp(32px, 3.6vw, 48px); line-height: 1.12; font-weight: 800">Deine App kann noch so gut sein.<br><span style="color: #F97066">Eine Lücke reicht, und alles steht still.</span></h2>
-<p style="margin: 22px 0 0; font-size: 18px; line-height: 1.6; color: #C9D0DA; max-width: 560px">Wer mit KI baut, denkt an Features, nicht an Angreifer. Doch nach einem Angriff geht es nicht mehr ums Wachsen, sondern um Schadensbegrenzung. Mit deinem Geld, deiner Zeit und deinem Namen.</p>
-<p style="margin: 18px 0 0; font-size: 18px; line-height: 1.6; color: #FFFFFF; font-weight: 600">So kann sich der Tag danach anfühlen.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 64px; align-items: center">
+<div style="flex: 1 1 480px; min-width: 0">
+<h2 class="hd" style="margin: 0; color: #FFFFFF; font-size: clamp(32px, 3.6vw, 48px); line-height: 1.1; font-weight: 700; text-wrap: balance">Was nach einem Angriff auf dich zukommt</h2>
+<p style="margin: 24px 0 0; font-size: 18px; line-height: 1.65; max-width: 540px">Die meisten Lücken in KI-gebauten Apps sind schnell gefunden, auch von Leuten, die nichts Gutes vorhaben. Fällt so eine Lücke erst nach dem Launch auf, kann der nächste Morgen so aussehen.</p>
 </div>
-<div style="flex: 1 1 440px; min-width: 0">
-<div style="background: #111A2E; border: 1px solid #1F2A3D; border-radius: 20px; padding: 16px; display: flex; flex-direction: column; gap: 10px">
-<div style="display: flex; justify-content: space-between; padding: 4px 6px 6px; font-size: 12px; color: #98A2B3"><span>Mitteilungen</span><span>Beispiel-Szenario</span></div>
-<div style="display: flex; gap: 12px; align-items: flex-start; background: #FFFFFF; color: #0F1B3D; border-radius: 14px; padding: 14px 16px; box-shadow: 0 8px 20px rgba(0,0,0,0.3)"><span style="flex: none; width: 34px; height: 34px; border-radius: 9px; background: #FEE4E2; color: #D92D20; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M3 5v14a9 3 0 0 0 18 0V5"></path><path d="M3 12a9 3 0 0 0 18 0"></path></svg></span><div style="flex: 1 1 auto; min-width: 0"><div style="display: flex; justify-content: space-between; gap: 8px; font-size: 12px; color: #667085"><span style="font-weight: 600; color: #344054">Datenbank</span><span>jetzt</span></div><div style="font-size: 14px; font-weight: 600; line-height: 1.4; margin-top: 2px">12.480 Kundendatensätze wurden exportiert</div></div></div>
-<div style="display: flex; gap: 12px; align-items: flex-start; background: #FFFFFF; color: #0F1B3D; border-radius: 14px; padding: 14px 16px; box-shadow: 0 8px 20px rgba(0,0,0,0.3)"><span style="flex: none; width: 34px; height: 34px; border-radius: 9px; background: #FEE4E2; color: #D92D20; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="m17 8 5 5"></path><path d="m22 8-5 5"></path></svg></span><div style="flex: 1 1 auto; min-width: 0"><div style="display: flex; justify-content: space-between; gap: 8px; font-size: 12px; color: #667085"><span style="font-weight: 600; color: #344054">Login</span><span>vor 4 Min.</span></div><div style="font-size: 14px; font-weight: 600; line-height: 1.4; margin-top: 2px">Admin-Login aus unbekanntem Land</div></div></div>
-<div style="display: flex; gap: 12px; align-items: flex-start; background: #FFFFFF; color: #0F1B3D; border-radius: 14px; padding: 14px 16px; box-shadow: 0 8px 20px rgba(0,0,0,0.3)"><span style="flex: none; width: 34px; height: 34px; border-radius: 9px; background: #FEF0C7; color: #B54708; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 7-8.5 8.5-5-5L2 17"></path><path d="M16 7h6v6"></path></svg></span><div style="flex: 1 1 auto; min-width: 0"><div style="display: flex; justify-content: space-between; gap: 8px; font-size: 12px; color: #667085"><span style="font-weight: 600; color: #344054">Cloud-Kosten</span><span>vor 18 Min.</span></div><div style="font-size: 14px; font-weight: 600; line-height: 1.4; margin-top: 2px">Tagesbudget um 1.900 % überschritten</div></div></div>
-<div style="display: flex; gap: 12px; align-items: flex-start; background: #FFFFFF; color: #0F1B3D; border-radius: 14px; padding: 14px 16px; box-shadow: 0 8px 20px rgba(0,0,0,0.3)"><span style="flex: none; width: 34px; height: 34px; border-radius: 9px; background: #EFF4FF; color: #2563EB; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg></span><div style="flex: 1 1 auto; min-width: 0"><div style="display: flex; justify-content: space-between; gap: 8px; font-size: 12px; color: #667085"><span style="font-weight: 600; color: #344054">Postfach</span><span>vor 1 Std.</span></div><div style="font-size: 14px; font-weight: 600; line-height: 1.4; margin-top: 2px">Kunde: „Warum ist mein Passwort im Netz?“</div></div></div>
-<div style="display: flex; gap: 12px; align-items: flex-start; background: #FFFFFF; color: #0F1B3D; border-radius: 14px; padding: 14px 16px; box-shadow: 0 8px 20px rgba(0,0,0,0.3)"><span style="flex: none; width: 34px; height: 34px; border-radius: 9px; background: #FEE4E2; color: #D92D20; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M12 6v6l4 2"></path></svg></span><div style="flex: 1 1 auto; min-width: 0"><div style="display: flex; justify-content: space-between; gap: 8px; font-size: 12px; color: #667085"><span style="font-weight: 600; color: #344054">Erinnerung</span><span>heute</span></div><div style="font-size: 14px; font-weight: 600; line-height: 1.4; margin-top: 2px">Datenpanne binnen 72 Std. der Behörde melden</div></div></div>
+<div style="flex: 1 1 420px; min-width: 0">
+<div style="display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; gap: 14px; align-items: flex-start; background: #FFFFFF; color: #0B1B2B; border-radius: 14px; padding: 14px 18px; box-shadow: 0 10px 24px rgba(0,0,0,0.35)"><span style="flex: none; width: 34px; height: 34px; border-radius: 9px; background: #FDECEC; color: #B42318; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M3 5v14a9 3 0 0 0 18 0V5"></path><path d="M3 12a9 3 0 0 0 18 0"></path></svg></span><div style="flex: 1 1 auto; min-width: 0"><div style="display: flex; justify-content: space-between; gap: 8px; font-size: 12px; color: #5B6673"><span style="font-weight: 600; color: #344054">Datenbank</span><span>jetzt</span></div><div style="font-size: 15px; font-weight: 600; line-height: 1.4; margin-top: 2px">12.480 Kundendatensätze wurden exportiert</div></div></div>
+<div style="display: flex; gap: 14px; align-items: flex-start; background: #FFFFFF; color: #0B1B2B; border-radius: 14px; padding: 14px 18px; box-shadow: 0 10px 24px rgba(0,0,0,0.35)"><span style="flex: none; width: 34px; height: 34px; border-radius: 9px; background: #FDECEC; color: #B42318; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="m17 8 5 5"></path><path d="m22 8-5 5"></path></svg></span><div style="flex: 1 1 auto; min-width: 0"><div style="display: flex; justify-content: space-between; gap: 8px; font-size: 12px; color: #5B6673"><span style="font-weight: 600; color: #344054">Login</span><span>vor 4 Min.</span></div><div style="font-size: 15px; font-weight: 600; line-height: 1.4; margin-top: 2px">Admin-Login aus unbekanntem Land</div></div></div>
+<div style="display: flex; gap: 14px; align-items: flex-start; background: #FFFFFF; color: #0B1B2B; border-radius: 14px; padding: 14px 18px; box-shadow: 0 10px 24px rgba(0,0,0,0.35)"><span style="flex: none; width: 34px; height: 34px; border-radius: 9px; background: #FEF4E2; color: #93370D; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 7-8.5 8.5-5-5L2 17"></path><path d="M16 7h6v6"></path></svg></span><div style="flex: 1 1 auto; min-width: 0"><div style="display: flex; justify-content: space-between; gap: 8px; font-size: 12px; color: #5B6673"><span style="font-weight: 600; color: #344054">Cloud-Kosten</span><span>vor 18 Min.</span></div><div style="font-size: 15px; font-weight: 600; line-height: 1.4; margin-top: 2px">Tagesbudget um 1.900 % überschritten</div></div></div>
+<div style="display: flex; gap: 14px; align-items: flex-start; background: #FFFFFF; color: #0B1B2B; border-radius: 14px; padding: 14px 18px; box-shadow: 0 10px 24px rgba(0,0,0,0.35)"><span style="flex: none; width: 34px; height: 34px; border-radius: 9px; background: #EAF1FB; color: #1D4ED8; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg></span><div style="flex: 1 1 auto; min-width: 0"><div style="display: flex; justify-content: space-between; gap: 8px; font-size: 12px; color: #5B6673"><span style="font-weight: 600; color: #344054">Postfach</span><span>vor 1 Std.</span></div><div style="font-size: 15px; font-weight: 600; line-height: 1.4; margin-top: 2px">Kunde: „Warum ist mein Passwort im Netz?“</div></div></div>
+<div style="display: flex; gap: 14px; align-items: flex-start; background: #FFFFFF; color: #0B1B2B; border-radius: 14px; padding: 14px 18px; box-shadow: 0 10px 24px rgba(0,0,0,0.35)"><span style="flex: none; width: 34px; height: 34px; border-radius: 9px; background: #FDECEC; color: #B42318; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M12 6v6l4 2"></path></svg></span><div style="flex: 1 1 auto; min-width: 0"><div style="display: flex; justify-content: space-between; gap: 8px; font-size: 12px; color: #5B6673"><span style="font-weight: 600; color: #344054">Erinnerung</span><span>heute</span></div><div style="font-size: 15px; font-weight: 600; line-height: 1.4; margin-top: 2px">Datenpanne binnen 72 Std. der Behörde melden</div></div></div>
+<p style="margin: 6px 4px 0; font-size: 13px; color: #8FA0B3">Ausgedachtes Beispiel</p>
 </div>
 </div>
 </div>
-<div style="display: flex; flex-wrap: wrap; gap: 16px; margin-top: 64px">
-<div style="flex: 1 1 330px; background: #111A2E; border: 1px solid #1F2A3D; border-radius: 14px; padding: 26px">
-<span style="width: 42px; height: 42px; border-radius: 10px; background: #2A1517; color: #F97066; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M3 5v14a9 3 0 0 0 18 0V5"></path><path d="M3 12a9 3 0 0 0 18 0"></path></svg></span>
-<h3 class="hd" style="margin: 16px 0 6px; color: #FFFFFF; font-size: 19px; font-weight: 700">Datenleck</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #A3ACB9">Namen, Adressen, Passwörter, Zahlungsdaten: einmal im Netz, für immer im Netz.</p>
+
+<div style="display: flex; flex-wrap: wrap; column-gap: 56px; margin-top: 72px; border-top: 1px solid #1F3348">
+<div style="flex: 1 1 320px; display: flex; gap: 18px; padding: 26px 0; border-bottom: 1px solid #1F3348"><span class="hd" style="flex: none; width: 34px; font-size: 15px; font-weight: 700; color: #F97066">01</span><div><h3 class="hd" style="margin: 0; color: #FFFFFF; font-size: 19px; font-weight: 700">Datenleck</h3><p style="margin: 6px 0 0; font-size: 15px; line-height: 1.55">Namen, Adressen, Passwörter und Zahlungsdaten, die einmal im Netz sind, bekommst du nicht zurück.</p></div></div>
+<div style="flex: 1 1 320px; display: flex; gap: 18px; padding: 26px 0; border-bottom: 1px solid #1F3348"><span class="hd" style="flex: none; width: 34px; font-size: 15px; font-weight: 700; color: #F97066">02</span><div><h3 class="hd" style="margin: 0; color: #FFFFFF; font-size: 19px; font-weight: 700">Übernommene Konten</h3><p style="margin: 6px 0 0; font-size: 15px; line-height: 1.55">Fremde melden sich als deine Kunden an oder gleich mit deinem Admin-Zugang.</p></div></div>
+<div style="flex: 1 1 320px; display: flex; gap: 18px; padding: 26px 0; border-bottom: 1px solid #1F3348"><span class="hd" style="flex: none; width: 34px; font-size: 15px; font-weight: 700; color: #F97066">03</span><div><h3 class="hd" style="margin: 0; color: #FFFFFF; font-size: 19px; font-weight: 700">Erpressung</h3><p style="margin: 6px 0 0; font-size: 15px; line-height: 1.55">Deine Daten werden verschlüsselt oder kopiert, danach kommt die Forderung.</p></div></div>
+<div style="flex: 1 1 320px; display: flex; gap: 18px; padding: 26px 0; border-bottom: 1px solid #1F3348"><span class="hd" style="flex: none; width: 34px; font-size: 15px; font-weight: 700; color: #F97066">04</span><div><h3 class="hd" style="margin: 0; color: #FFFFFF; font-size: 19px; font-weight: 700">Hohe Rechnungen</h3><p style="margin: 6px 0 0; font-size: 15px; line-height: 1.55">Andere nutzen deine Server und KI-Dienste mit. Bezahlen musst du.</p></div></div>
+<div style="flex: 1 1 320px; display: flex; gap: 18px; padding: 26px 0; border-bottom: 1px solid #1F3348"><span class="hd" style="flex: none; width: 34px; font-size: 15px; font-weight: 700; color: #F97066">05</span><div><h3 class="hd" style="margin: 0; color: #FFFFFF; font-size: 19px; font-weight: 700">Bußgeld und Haftung</h3><p style="margin: 6px 0 0; font-size: 15px; line-height: 1.55">Die DSGVO sieht bis zu 20 Mio. € oder 4 % vom Jahresumsatz vor, dazu kommt Schadensersatz.</p></div></div>
+<div style="flex: 1 1 320px; display: flex; gap: 18px; padding: 26px 0; border-bottom: 1px solid #1F3348"><span class="hd" style="flex: none; width: 34px; font-size: 15px; font-weight: 700; color: #F97066">06</span><div><h3 class="hd" style="margin: 0; color: #FFFFFF; font-size: 19px; font-weight: 700">Verlorenes Vertrauen</h3><p style="margin: 6px 0 0; font-size: 15px; line-height: 1.55">Kunden kündigen, Partner springen ab und Investoren fragen nach. Das dauert lange, bis es wieder gut ist.</p></div></div>
 </div>
-<div style="flex: 1 1 330px; background: #111A2E; border: 1px solid #1F2A3D; border-radius: 14px; padding: 26px">
-<span style="width: 42px; height: 42px; border-radius: 10px; background: #2A1517; color: #F97066; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="m17 8 5 5"></path><path d="m22 8-5 5"></path></svg></span>
-<h3 class="hd" style="margin: 16px 0 6px; color: #FFFFFF; font-size: 19px; font-weight: 700">Konten übernommen</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #A3ACB9">Angreifer loggen sich als deine Kunden ein, oder gleich als du selbst.</p>
-</div>
-<div style="flex: 1 1 330px; background: #111A2E; border: 1px solid #1F2A3D; border-radius: 14px; padding: 26px">
-<span style="width: 42px; height: 42px; border-radius: 10px; background: #2A1517; color: #F97066; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg></span>
-<h3 class="hd" style="margin: 16px 0 6px; color: #FFFFFF; font-size: 19px; font-weight: 700">Erpressung</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #A3ACB9">Deine Daten werden verschlüsselt oder kopiert. Dann kommt die Lösegeldforderung.</p>
-</div>
-<div style="flex: 1 1 330px; background: #111A2E; border: 1px solid #1F2A3D; border-radius: 14px; padding: 26px">
-<span style="width: 42px; height: 42px; border-radius: 10px; background: #2A1517; color: #F97066; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 7-8.5 8.5-5-5L2 17"></path><path d="M16 7h6v6"></path></svg></span>
-<h3 class="hd" style="margin: 16px 0 6px; color: #FFFFFF; font-size: 19px; font-weight: 700">Kostenexplosion</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #A3ACB9">Fremde nutzen deine Server und KI-Dienste. Die Rechnung landet bei dir.</p>
-</div>
-<div style="flex: 1 1 330px; background: #111A2E; border: 1px solid #1F2A3D; border-radius: 14px; padding: 26px">
-<span style="width: 42px; height: 42px; border-radius: 10px; background: #2A1517; color: #F97066; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18"></path><path d="M7 21h10"></path><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"></path><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"></path><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"></path></svg></span>
-<h3 class="hd" style="margin: 16px 0 6px; color: #FFFFFF; font-size: 19px; font-weight: 700">Bußgeld &amp; Haftung</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #A3ACB9">Nach DSGVO drohen bis zu 20 Mio. € oder 4 % vom Jahresumsatz, dazu Schadensersatz.</p>
-</div>
-<div style="flex: 1 1 330px; background: #111A2E; border: 1px solid #1F2A3D; border-radius: 14px; padding: 26px">
-<span style="width: 42px; height: 42px; border-radius: 10px; background: #2A1517; color: #F97066; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"></path><path d="m12 13-1-1 2-2-3-3 2-2"></path></svg></span>
-<h3 class="hd" style="margin: 16px 0 6px; color: #FFFFFF; font-size: 19px; font-weight: 700">Vertrauen weg</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #A3ACB9">Kunden kündigen, Partner springen ab, Investoren stellen Fragen. Ein Ruf ist schnell ruiniert.</p>
-</div>
-</div>
-<div style="margin-top: 40px; padding-top: 32px; border-top: 1px solid #1F2A3D; display: flex; flex-wrap: wrap; gap: 20px 32px; align-items: center; justify-content: space-between">
-<p class="hd" style="flex: 1 1 520px; margin: 0; color: #FFFFFF; font-size: 22px; line-height: 1.35; font-weight: 700">Die gute Nachricht: Das meiste davon lässt sich verhindern, <span style="color: #4ADE80">wenn vorher jemand hinschaut.</span></p>
-<a href="#preise" style="background: #15803D; color: #FFFFFF; text-decoration: none; padding: 0 26px; min-height: 54px; border-radius: 10px; font-weight: 600; font-size: 16px; display: inline-flex; align-items: center; gap: 10px">App jetzt prüfen lassen <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a>
+
+<div style="margin-top: 48px; display: flex; flex-wrap: wrap; gap: 20px 32px; align-items: center; justify-content: space-between">
+<p class="hd" style="flex: 1 1 480px; margin: 0; color: #FFFFFF; font-size: 24px; line-height: 1.35; font-weight: 700">Fast alles davon lässt sich vor dem Launch finden.</p>
+<a href="#preise" style="background: #0F7A4E; color: #FFFFFF; text-decoration: none; padding: 0 26px; min-height: 54px; border-radius: 8px; font-weight: 600; font-size: 16px; display: inline-flex; align-items: center">Prüfung buchen</a>
 </div>
 </div>
 </section>
 
-<section id="ablauf" style="padding: 88px 0">
+<section id="ablauf" style="padding: 104px 0">
 <div class="w">
-<div style="text-align: center">
-<h2 class="hd" style="margin: 0; font-size: clamp(30px, 3.4vw, 40px); font-weight: 800">So funktioniert's</h2>
-<p style="margin: 10px 0 0; font-size: 17px; color: #475467">In 4 einfachen Schritten zu deinem Prüfergebnis.</p>
-</div>
-<div style="display: flex; flex-wrap: wrap; gap: 16px; align-items: stretch; margin-top: 44px">
-<div style="flex: 1 1 200px; position: relative; border: 1px solid #E4E7EC; border-radius: 14px; padding: 28px 20px 24px; text-align: center">
-<span style="position: absolute; left: 16px; top: 16px; width: 28px; height: 28px; border-radius: 50%; background: #ECFDF3; color: #15803D; font-size: 13px; font-weight: 700; display: flex; align-items: center; justify-content: center">1</span>
-<svg class="ic" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path><path d="M16 13H8"></path><path d="M16 17H8"></path></svg>
-<h3 class="hd" style="margin: 14px 0 6px; font-size: 18px; font-weight: 700">App einreichen</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #475467">Link zu App oder Code, dazu eine schriftliche Prüf-Freigabe</p>
-</div>
-<svg class="ar" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#98A2B3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; align-self: center"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
-<div style="flex: 1 1 200px; position: relative; border: 1px solid #E4E7EC; border-radius: 14px; padding: 28px 20px 24px; text-align: center">
-<span style="position: absolute; left: 16px; top: 16px; width: 28px; height: 28px; border-radius: 50%; background: #ECFDF3; color: #15803D; font-size: 13px; font-weight: 700; display: flex; align-items: center; justify-content: center">2</span>
-<svg class="ic" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.3-4.3"></path></svg>
-<h3 class="hd" style="margin: 14px 0 6px; font-size: 18px; font-weight: 700">Prüfung</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #475467">Automatischer Vor-Check, danach prüft Holger von Hand</p>
-</div>
-<svg class="ar" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#98A2B3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; align-self: center"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
-<div style="flex: 1 1 200px; position: relative; border: 1px solid #E4E7EC; border-radius: 14px; padding: 28px 20px 24px; text-align: center">
-<span style="position: absolute; left: 16px; top: 16px; width: 28px; height: 28px; border-radius: 50%; background: #ECFDF3; color: #15803D; font-size: 13px; font-weight: 700; display: flex; align-items: center; justify-content: center">3</span>
-<svg class="ic" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 20v-6"></path><path d="M12 20V8"></path><path d="M18 20V4"></path></svg>
-<h3 class="hd" style="margin: 14px 0 6px; font-size: 18px; font-weight: 700">Urteil</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #475467">GO, FIX oder STOP – freigegeben von Holger persönlich</p>
-</div>
-<svg class="ar" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#98A2B3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; align-self: center"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
-<div style="flex: 1 1 200px; position: relative; border: 1px solid #E4E7EC; border-radius: 14px; padding: 28px 20px 24px; text-align: center">
-<span style="position: absolute; left: 16px; top: 16px; width: 28px; height: 28px; border-radius: 50%; background: #ECFDF3; color: #15803D; font-size: 13px; font-weight: 700; display: flex; align-items: center; justify-content: center">4</span>
-<svg class="ic" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 17 2 2 4-4"></path><path d="m3 7 2 2 4-4"></path><path d="M13 6h8"></path><path d="M13 12h8"></path><path d="M13 18h8"></path></svg>
-<h3 class="hd" style="margin: 14px 0 6px; font-size: 18px; font-weight: 700">Nächster Schritt</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #475467">Konkrete Lösungen statt leerer Theorie</p>
-</div>
+<h2 class="hd" style="margin: 0; font-size: clamp(32px, 3.6vw, 46px); line-height: 1.1; font-weight: 700">So läuft eine Prüfung ab</h2>
+<p style="margin: 16px 0 0; font-size: 18px; line-height: 1.65; max-width: 620px">Buchen, Zugang geben, Ergebnis bekommen. Die Routine übernehmen Werkzeuge, alles Wichtige schaue ich mir selbst an.</p>
+<div style="display: flex; flex-wrap: wrap; column-gap: 32px; margin-top: 56px">
+<div style="flex: 1 1 220px; padding: 24px 0 32px; border-top: 2px solid #0B1B2B"><div class="hd" style="font-size: 15px; font-weight: 700; color: #0F7A4E">01</div><h3 class="hd" style="margin: 18px 0 8px; font-size: 21px; font-weight: 700">Paket buchen</h3><p style="margin: 0; font-size: 16px; line-height: 1.6">Online bezahlen, ohne Konto. Deinen Zugangslink bekommst du per E-Mail.</p></div>
+<div style="flex: 1 1 220px; padding: 24px 0 32px; border-top: 2px solid #0B1B2B"><div class="hd" style="font-size: 15px; font-weight: 700; color: #0F7A4E">02</div><h3 class="hd" style="margin: 18px 0 8px; font-size: 21px; font-weight: 700">Zugang geben</h3><p style="margin: 0; font-size: 16px; line-height: 1.6">Link zu Code oder App, dazu eine kurze schriftliche Freigabe für die Prüfung.</p></div>
+<div style="flex: 1 1 220px; padding: 24px 0 32px; border-top: 2px solid #0B1B2B"><div class="hd" style="font-size: 15px; font-weight: 700; color: #0F7A4E">03</div><h3 class="hd" style="margin: 18px 0 8px; font-size: 21px; font-weight: 700">Ich prüfe</h3><p style="margin: 0; font-size: 16px; line-height: 1.6">Logins, Rechte und Datenflüsse sehe ich mir so an, wie es ein Angreifer tun würde.</p></div>
+<div style="flex: 1 1 220px; padding: 24px 0 32px; border-top: 2px solid #0B1B2B"><div class="hd" style="font-size: 15px; font-weight: 700; color: #0F7A4E">04</div><h3 class="hd" style="margin: 18px 0 8px; font-size: 21px; font-weight: 700">Du bekommst dein Urteil</h3><p style="margin: 0; font-size: 16px; line-height: 1.6">Als Bericht per E-Mail und PDF, mit einer Anleitung zu jedem Befund.</p></div>
 </div>
 </div>
 </section>
 
-<section id="preise" style="background: #F5F8FC; padding: 88px 0">
-<div class="w">
-<div style="text-align: center">
-<h2 class="hd" style="margin: 0; font-size: clamp(30px, 3.4vw, 40px); font-weight: 800">Drei klare Angebote</h2>
-<p style="margin: 10px 0 0; font-size: 17px; color: #475467">Wähle den passenden Check für deine App.</p>
+<section id="urteil" style="background: #F5F6F3; padding: 104px 0">
+<div class="w" style="display: flex; flex-wrap: wrap; gap: 64px; align-items: flex-start">
+<div style="flex: 1 1 380px; min-width: 0">
+<h2 class="hd" style="margin: 0; font-size: clamp(32px, 3.6vw, 46px); line-height: 1.1; font-weight: 700; text-wrap: balance">Am Ende steht ein klares Urteil</h2>
+<p style="margin: 20px 0 0; font-size: 18px; line-height: 1.65">Der Bericht beantwortet zuerst die Frage, die dich interessiert: Kann deine App so live gehen? Danach folgen die Details, jeweils mit einer Anleitung, wie du sie behebst.</p>
+<p style="margin: 28px 0 0; padding-top: 24px; border-top: 1px solid #DADDD6; font-size: 16px; line-height: 1.6; color: #0B1B2B">Ist deine App in Ordnung, sage ich dir das auch. Ich verkaufe dir kein größeres Paket, das du nicht brauchst.</p>
 </div>
-<div style="display: flex; flex-wrap: wrap; gap: 20px; margin-top: 44px; align-items: stretch">
-<div style="flex: 1 1 300px; background: #FFFFFF; border: 1px solid #E4E7EC; border-radius: 16px; padding: 30px; display: flex; flex-direction: column; box-shadow: 0 6px 18px rgba(15,27,61,0.05)">
+<div style="flex: 1 1 520px; min-width: 0; background: #FFFFFF; border: 1px solid #E6E8EB; border-radius: 16px">
+<div style="display: flex; gap: 22px; padding: 28px 30px; border-bottom: 1px solid #E6E8EB"><span style="flex: none; width: 14px; height: 14px; border-radius: 4px; background: #12A150; margin-top: 12px"></span><div><div class="hd" style="font-size: 28px; font-weight: 700">GO</div><div style="font-size: 16px; font-weight: 600; color: #0B1B2B; margin-top: 2px">Bereit für echte Nutzer</div><p style="margin: 6px 0 0; font-size: 15px; line-height: 1.6">Keine kritischen Lücken. Der Bericht dient dir als Nachweis gegenüber Kunden und Investoren.</p></div></div>
+<div style="display: flex; gap: 22px; padding: 28px 30px; border-bottom: 1px solid #E6E8EB"><span style="flex: none; width: 14px; height: 14px; border-radius: 4px; background: #F5A524; margin-top: 12px"></span><div><div class="hd" style="font-size: 28px; font-weight: 700">FIX</div><div style="font-size: 16px; font-weight: 600; color: #0B1B2B; margin-top: 2px">Vor dem Launch nachbessern</div><p style="margin: 6px 0 0; font-size: 15px; line-height: 1.6">Es gibt Lücken, die du schließen solltest. Was zu tun ist, steht Schritt für Schritt im Bericht.</p></div></div>
+<div style="display: flex; gap: 22px; padding: 28px 30px"><span style="flex: none; width: 14px; height: 14px; border-radius: 4px; background: #B42318; margin-top: 12px"></span><div><div class="hd" style="font-size: 28px; font-weight: 700">STOP</div><div style="font-size: 16px; font-weight: 600; color: #0B1B2B; margin-top: 2px">So nicht live gehen</div><p style="margin: 6px 0 0; font-size: 15px; line-height: 1.6">Kritische Lücken, die Nutzerdaten gefährden. Erst beheben, dann prüfe ich nach.</p></div></div>
+</div>
+</div>
+</section>
+
+<section id="preise" style="padding: 104px 0">
+<div class="w">
+<h2 class="hd" style="margin: 0; font-size: clamp(32px, 3.6vw, 46px); line-height: 1.1; font-weight: 700">Preise</h2>
+<p style="margin: 16px 0 0; font-size: 18px; line-height: 1.65; max-width: 620px">Feste Leistung zum festen Preis. Was ein Paket nicht abdeckt, sage ich dir vorher.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 20px; margin-top: 52px; align-items: stretch">
+<div style="flex: 1 1 300px; border: 1px solid #E6E8EB; border-radius: 16px; padding: 32px; display: flex; flex-direction: column">
 <h3 class="hd" style="margin: 0; font-size: 22px; font-weight: 700">Quick-Check</h3>
-<div class="hd" style="margin: 6px 0 4px; font-size: 40px; font-weight: 800">990 €</div>
-<p style="margin: 0 0 22px; font-size: 14px; color: #475467">einmalig · Ergebnis in 3 Werktagen</p>
-<ul class="ck" style="flex-grow: 1; font-size: 15px; color: #344054">
-<li>Schneller Sicherheits-Check vor dem Launch</li>
-<li>Persönliche Durchsicht durch Holger</li>
-<li>Klares Urteil: GO, FIX oder STOP</li>
-<li>Lösung zu jedem Befund</li>
+<p style="margin: 6px 0 0; font-size: 15px; color: #5B6673">Für alle, die bald live gehen.</p>
+<div class="hd" style="margin: 26px 0 4px; font-size: 44px; font-weight: 700">990 €</div>
+<p style="margin: 0 0 26px; font-size: 14px; color: #0F7A4E; font-weight: 600">Wird beim Audit voll angerechnet</p>
+<ul class="ck" style="flex-grow: 1; font-size: 15px">
+<li>Prüfung von Code und Live-App</li>
+<li>Die kritischen Stellen sehe ich mir persönlich an</li>
+<li>Urteil: GO, FIX oder STOP</li>
+<li>Anleitung zu jedem Befund</li>
+<li>Ergebnis in 3 Werktagen</li>
 </ul>
-<a href="#kontakt" style="margin-top: 22px; background: #15803D; color: #FFFFFF; text-decoration: none; min-height: 50px; border-radius: 10px; font-weight: 600; display: flex; align-items: center; justify-content: center; gap: 8px">Check starten <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a>
+<a href="#kontakt" style="margin-top: 26px; background: #0F7A4E; color: #FFFFFF; text-decoration: none; min-height: 52px; border-radius: 8px; font-weight: 600; display: flex; align-items: center; justify-content: center">Quick-Check buchen</a>
 </div>
-<div style="flex: 1 1 300px; position: relative; background: #FFFFFF; border: 2px solid #15803D; border-radius: 16px; padding: 30px; display: flex; flex-direction: column; box-shadow: 0 14px 32px rgba(21,128,61,0.12)">
-<span style="position: absolute; right: 18px; top: -13px; background: #15803D; color: #FFFFFF; font-size: 12px; font-weight: 600; padding: 5px 12px; border-radius: 999px">Empfohlen</span>
-<h3 class="hd" style="margin: 0; font-size: 22px; font-weight: 700">Audit</h3>
-<div class="hd" style="margin: 6px 0 4px; font-size: 40px; font-weight: 800"><span style="font-size: 18px; font-weight: 600; color: #475467">ab </span>3.900 €</div>
-<p style="margin: 0 0 22px; font-size: 14px; color: #475467">einmalig · Quick-Check wird angerechnet</p>
-<ul class="ck" style="flex-grow: 1; font-size: 15px; color: #344054">
+<div style="flex: 1 1 300px; background: #0B1B2B; color: #C5CED8; border-radius: 16px; padding: 32px; display: flex; flex-direction: column">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px"><h3 class="hd" style="margin: 0; color: #FFFFFF; font-size: 22px; font-weight: 700">Audit</h3><span style="font-size: 13px; font-weight: 600; color: #6EE7A8">Empfohlen</span></div>
+<p style="margin: 6px 0 0; font-size: 15px">Für Apps mit echten Nutzern und Zahlungen.</p>
+<div class="hd" style="margin: 26px 0 4px; color: #FFFFFF; font-size: 44px; font-weight: 700"><span style="font-size: 18px; font-weight: 500; color: #C5CED8">ab </span>3.900 €</div>
+<p style="margin: 0 0 26px; font-size: 14px">einmalig</p>
+<ul class="ck" style="flex-grow: 1; font-size: 15px; color: #E3E8EE">
+<li>Alles aus dem Quick-Check</li>
 <li>Vollständige Prüfung von Code und laufender App</li>
-<li>Ergebnis-Call per Video</li>
+<li>Ergebnisgespräch mit mir per Video</li>
 <li>Nachtest nach deinen Fixes</li>
 <li>Datierter Prüfbericht für Kunden und Investoren</li>
 </ul>
-<a href="#kontakt" style="margin-top: 22px; background: #15803D; color: #FFFFFF; text-decoration: none; min-height: 50px; border-radius: 10px; font-weight: 600; display: flex; align-items: center; justify-content: center; gap: 8px">Audit anfragen <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a>
+<a href="#kontakt" style="margin-top: 26px; background: #0F7A4E; color: #FFFFFF; text-decoration: none; min-height: 52px; border-radius: 8px; font-weight: 600; display: flex; align-items: center; justify-content: center">Audit anfragen</a>
 </div>
-<div style="flex: 1 1 300px; background: #FFFFFF; border: 1px solid #E4E7EC; border-radius: 16px; padding: 30px; display: flex; flex-direction: column; box-shadow: 0 6px 18px rgba(15,27,61,0.05)">
+<div style="flex: 1 1 300px; border: 1px solid #E6E8EB; border-radius: 16px; padding: 32px; display: flex; flex-direction: column">
 <h3 class="hd" style="margin: 0; font-size: 22px; font-weight: 700">Launch-Begleitung</h3>
-<div class="hd" style="margin: 6px 0 4px; font-size: 40px; font-weight: 800"><span style="font-size: 18px; font-weight: 600; color: #475467">ab </span>9.900 €</div>
-<p style="margin: 0 0 22px; font-size: 14px; color: #475467">für 3 Monate · Audit inklusive</p>
-<ul class="ck" style="flex-grow: 1; font-size: 15px; color: #344054">
+<p style="margin: 6px 0 0; font-size: 15px; color: #5B6673">Für Teams, die nach dem Launch schnell weiterbauen.</p>
+<div class="hd" style="margin: 26px 0 4px; font-size: 44px; font-weight: 700"><span style="font-size: 18px; font-weight: 500; color: #5B6673">ab </span>9.900 €</div>
+<p style="margin: 0 0 26px; font-size: 14px; color: #5B6673">für 3 Monate, Audit inklusive</p>
+<ul class="ck" style="flex-grow: 1; font-size: 15px">
 <li>Alles aus dem Audit</li>
-<li>Wöchentlicher Call, 30 Minuten</li>
+<li>Wöchentlicher Call mit mir, 30 Minuten</li>
 <li>Prüfung neuer Features vor dem Release</li>
-<li>Direkter Draht für Security-Fragen</li>
+<li>Direkter Draht bei Sicherheitsfragen</li>
 </ul>
-<a href="#kontakt" style="margin-top: 22px; border: 1.5px solid #15803D; color: #15803D; text-decoration: none; min-height: 50px; border-radius: 10px; font-weight: 600; display: flex; align-items: center; justify-content: center; gap: 8px; box-sizing: border-box">Begleitung anfragen</a>
+<a href="#kontakt" style="margin-top: 26px; border: 1.5px solid #0B1B2B; color: #0B1B2B; text-decoration: none; min-height: 52px; border-radius: 8px; font-weight: 600; display: flex; align-items: center; justify-content: center">Begleitung anfragen</a>
 </div>
 </div>
-<div style="display: flex; align-items: center; justify-content: center; gap: 12px; margin-top: 28px">
-<span style="flex: none; width: 26px; height: 26px; border-radius: 50%; background: #16A34A; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-size: 18px; font-weight: 600; line-height: 1" aria-hidden="true">+</span>
-<p style="margin: 0; font-size: 14px; line-height: 1.45; color: #344054"><strong style="color: #0F1B3D">Kein Risiko beim Einstieg:</strong> Der Quick-Check wird beim Audit voll angerechnet. Alle Preise zzgl. MwSt.</p>
-</div>
+<p style="margin: 24px 0 0; font-size: 14px; color: #5B6673">Alle Preise zzgl. MwSt.</p>
 </div>
 </section>
 
-<section id="fuer-wen" style="padding: 88px 0 40px">
-<div class="w">
-<div style="text-align: center">
-<h2 class="hd" style="margin: 0; font-size: clamp(30px, 3.4vw, 40px); font-weight: 800">Für wen ist zweitblick?</h2>
-<p style="margin: 10px 0 0; font-size: 17px; color: #475467">Für alle, deren App mit echten Nutzern und echten Daten arbeitet.</p>
+<section id="ueber-mich" style="background: #F5F6F3; padding: 104px 0">
+<div class="w" style="display: flex; flex-wrap: wrap; gap: 64px; align-items: flex-start">
+<div style="flex: 0 1 380px; min-width: 0">
+<div style="aspect-ratio: 4 / 5; background: #E4E6E1; border-radius: 16px; display: flex; align-items: center; justify-content: center; font-size: 15px; color: #5B6673">Foto Holger Hoppen</div>
 </div>
-<div style="display: flex; flex-wrap: wrap; gap: 16px; margin-top: 40px">
-<div style="flex: 1 1 230px; border: 1px solid #E4E7EC; border-radius: 14px; padding: 26px 20px; text-align: center">
-<svg class="ic" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 16V7a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v9m16 0H4m16 0 1.28 2.55a1 1 0 0 1-.9 1.45H3.62a1 1 0 0 1-.9-1.45L4 16"></path></svg>
-<h3 class="hd" style="margin: 12px 0 6px; font-size: 17px; font-weight: 700">Gründer &amp; Indie-Maker</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #475467">Vom ersten MVP bis zur App mit zahlenden Kunden.</p>
-</div>
-<div style="flex: 1 1 230px; border: 1px solid #E4E7EC; border-radius: 14px; padding: 26px 20px; text-align: center">
-<svg class="ic" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
-<h3 class="hd" style="margin: 12px 0 6px; font-size: 17px; font-weight: 700">Agenturen &amp; Freelancer</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #475467">Die mit KI für Kunden bauen und dafür geradestehen.</p>
-</div>
-<div style="flex: 1 1 230px; border: 1px solid #E4E7EC; border-radius: 14px; padding: 26px 20px; text-align: center">
-<svg class="ic" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="14" x="2" y="7" rx="2"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg>
-<h3 class="hd" style="margin: 12px 0 6px; font-size: 17px; font-weight: 700">Firmen mit eigenen Tools</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #475467">Interne Apps mit Kunden- oder Mitarbeiterdaten.</p>
-</div>
-<div style="flex: 1 1 230px; border: 1px solid #E4E7EC; border-radius: 14px; padding: 26px 20px; text-align: center">
-<svg class="ic" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="21" r="1"></circle><circle cx="19" cy="21" r="1"></circle><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"></path></svg>
-<h3 class="hd" style="margin: 12px 0 6px; font-size: 17px; font-weight: 700">Shops &amp; Plattformen</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #475467">Überall, wo Zahlungen und Kundenkonten im Spiel sind.</p>
+<div style="flex: 1 1 520px; min-width: 0">
+<p class="lbl" style="margin: 0 0 18px; color: #0F7A4E">Über mich</p>
+<h2 class="hd" style="margin: 0; font-size: clamp(32px, 3.6vw, 46px); line-height: 1.1; font-weight: 700">Ich bin Holger Hoppen.</h2>
+<p style="margin: 24px 0 0; font-size: 18px; line-height: 1.7">Ich arbeite seit über 20 Jahren in der IT-Sicherheit. 18 Jahre davon war ich beim BSI und habe dort drei Referate geleitet: die Erkennung von Angriffen auf Regierungsnetze, die Sicherheit von Industrieanlagen und das Nationale IT-Lagezentrum. Danach ging es zur Deutschen Bahn. Nebenbei unterrichte ich an Hochschulen, schreibe Bücher und entwickle Open-Source-Werkzeuge.</p>
+<p style="margin: 18px 0 0; font-size: 18px; line-height: 1.7">zweitblick habe ich gegründet, weil heute jeder mit KI eine App bauen kann und viele davon mit Lücken online gehen, die sich in kurzer Zeit finden lassen. Mir ist lieber, sie werden vor dem Launch gefunden.</p>
+<div style="display: flex; flex-direction: column; margin-top: 36px; border-top: 1px solid #DADDD6">
+<a href="https://www.linkedin.com/in/holger-hoppen-5b8b564b/" style="display: flex; justify-content: space-between; align-items: center; gap: 16px; min-height: 60px; border-bottom: 1px solid #DADDD6; text-decoration: none; color: #0B1B2B"><span><strong style="font-weight: 600">LinkedIn</strong><span style="color: #5B6673"> · Werdegang und Beiträge</span></span><span aria-hidden="true">→</span></a>
+<a href="https://seculancer.de" style="display: flex; justify-content: space-between; align-items: center; gap: 16px; min-height: 60px; border-bottom: 1px solid #DADDD6; text-decoration: none; color: #0B1B2B"><span><strong style="font-weight: 600">seculancer.de</strong><span style="color: #5B6673"> · Publikationen und Projekte</span></span><span aria-hidden="true">→</span></a>
+<a href="https://www.amazon.de/pwned-Es-kann-jeden-treffen/dp/1511828560" style="display: flex; justify-content: space-between; align-items: center; gap: 16px; min-height: 60px; border-bottom: 1px solid #DADDD6; text-decoration: none; color: #0B1B2B"><span><strong style="font-weight: 600">#pwned. Es kann jeden treffen!</strong><span style="color: #5B6673"> · Buch auf Amazon</span></span><span aria-hidden="true">→</span></a>
+<a href="https://www.amazon.de/dp/B0HDYM33TS" style="display: flex; justify-content: space-between; align-items: center; gap: 16px; min-height: 60px; border-bottom: 1px solid #DADDD6; text-decoration: none; color: #0B1B2B"><span><strong style="font-weight: 600">Der Hacktivist</strong><span style="color: #5B6673"> · Roman auf Amazon</span></span><span aria-hidden="true">→</span></a>
+<a href="https://hacker-history.de" style="display: flex; justify-content: space-between; align-items: center; gap: 16px; min-height: 60px; border-bottom: 1px solid #DADDD6; text-decoration: none; color: #0B1B2B"><span><strong style="font-weight: 600">hacker-history.de</strong><span style="color: #5B6673"> · Lernkarten zu echten Cybervorfällen</span></span><span aria-hidden="true">→</span></a>
 </div>
 </div>
 </div>
 </section>
 
-<section id="ergebnis" style="padding: 56px 0 88px">
-<div class="w">
-<div style="text-align: center">
-<h2 class="hd" style="margin: 0; font-size: clamp(30px, 3.4vw, 40px); font-weight: 800">Was du bekommst</h2>
-<p style="margin: 10px 0 0; font-size: 17px; color: #475467">Ein klares, verständliches Ergebnis – kein Fachchinesisch.</p>
+<section id="faq" style="padding: 104px 0">
+<div class="w" style="display: flex; flex-wrap: wrap; gap: 64px">
+<div style="flex: 1 1 300px; min-width: 0">
+<h2 class="hd" style="margin: 0; font-size: clamp(32px, 3.6vw, 46px); line-height: 1.1; font-weight: 700">Häufige Fragen</h2>
+<p style="margin: 16px 0 0; font-size: 17px; line-height: 1.6">Deine Frage ist nicht dabei? Schreib mir einfach.</p>
 </div>
-<div style="margin-top: 40px; border: 1px solid #E4E7EC; border-radius: 18px; padding: 16px; display: flex; flex-wrap: wrap; gap: 16px; box-shadow: 0 18px 40px rgba(15,27,61,0.07)">
-<div style="flex: 0 1 170px; min-width: 150px; padding: 8px 4px">
-<div style="display: flex; align-items: center; gap: 6px; padding: 0 8px 16px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke="#0F1B3D"></path><path d="m9 12 2 2 4-4" stroke="#16A34A"></path></svg><span class="hd" style="font-size: 16px; font-weight: 800">zweit<span style="color: #16A34A">blick</span></span></div>
-<div style="display: flex; flex-direction: column; gap: 4px; font-size: 13px">
-<span style="background: #ECFDF3; color: #15803D; font-weight: 600; border-radius: 8px; padding: 9px 10px">Übersicht</span>
-<span style="color: #475467; padding: 9px 10px">Befunde</span>
-<span style="color: #475467; padding: 9px 10px">Lösungen</span>
-<span style="color: #475467; padding: 9px 10px">Download PDF</span>
-</div>
-</div>
-<div style="flex: 1 1 220px; min-width: 0; border: 1px solid #EEF0F4; border-radius: 14px; padding: 20px">
-<p style="margin: 0; font-size: 13px; font-weight: 600; color: #0F1B3D">Gesamturteil</p>
-<div style="display: flex; align-items: center; gap: 12px; margin-top: 20px"><span style="flex: none; width: 34px; height: 34px; border-radius: 50%; background: #F79009; display: flex; align-items: center; justify-content: center"><svg width="16" height="16" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 6h6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"></path></svg></span><span class="hd" style="font-size: 30px; font-weight: 800">FIX</span></div>
-<p style="margin: 16px 0 0; font-size: 14px; line-height: 1.55; color: #475467">Deine App ist solide gebaut, hat aber Lücken, die du vor dem Launch schließen solltest.</p>
-<p style="margin: 14px 0 0; font-size: 12px; color: #667085">Freigegeben von Holger Hoppen</p>
-</div>
-<div style="flex: 1 1 240px; min-width: 0; border: 1px solid #EEF0F4; border-radius: 14px; padding: 20px">
-<p style="margin: 0 0 16px; font-size: 13px; font-weight: 600; color: #0F1B3D">Bewertung nach Bereichen</p>
-<div style="display: flex; flex-direction: column; gap: 13px; font-size: 13px">
-<div style="display: flex; align-items: center; gap: 10px"><span style="flex: none; width: 100px; color: #475467">Zugriffsrechte</span><span style="flex: 1 1 auto; height: 8px; border-radius: 4px; background: #F2F4F7"><span style="display: block; width: 40%; height: 8px; border-radius: 4px; background: #D92D20"></span></span><span style="flex: none; width: 28px; text-align: right; color: #344054">2/5</span></div>
-<div style="display: flex; align-items: center; gap: 10px"><span style="flex: none; width: 100px; color: #475467">Login &amp; Konten</span><span style="flex: 1 1 auto; height: 8px; border-radius: 4px; background: #F2F4F7"><span style="display: block; width: 80%; height: 8px; border-radius: 4px; background: #16A34A"></span></span><span style="flex: none; width: 28px; text-align: right; color: #344054">4/5</span></div>
-<div style="display: flex; align-items: center; gap: 10px"><span style="flex: none; width: 100px; color: #475467">Datenschutz</span><span style="flex: 1 1 auto; height: 8px; border-radius: 4px; background: #F2F4F7"><span style="display: block; width: 60%; height: 8px; border-radius: 4px; background: #FDB022"></span></span><span style="flex: none; width: 28px; text-align: right; color: #344054">3/5</span></div>
-<div style="display: flex; align-items: center; gap: 10px"><span style="flex: none; width: 100px; color: #475467">Konfiguration</span><span style="flex: 1 1 auto; height: 8px; border-radius: 4px; background: #F2F4F7"><span style="display: block; width: 80%; height: 8px; border-radius: 4px; background: #16A34A"></span></span><span style="flex: none; width: 28px; text-align: right; color: #344054">4/5</span></div>
-<div style="display: flex; align-items: center; gap: 10px"><span style="flex: none; width: 100px; color: #475467">Abhängigkeiten</span><span style="flex: 1 1 auto; height: 8px; border-radius: 4px; background: #F2F4F7"><span style="display: block; width: 100%; height: 8px; border-radius: 4px; background: #16A34A"></span></span><span style="flex: none; width: 28px; text-align: right; color: #344054">5/5</span></div>
-</div>
-</div>
-<div style="flex: 1 1 280px; min-width: 0; background: #F5F8FC; border-radius: 14px; padding: 20px">
-<p style="margin: 0 0 16px; font-size: 13px; font-weight: 600; color: #0F1B3D">Deine 3 nächsten Schritte</p>
-<div style="display: flex; flex-direction: column; gap: 14px">
-<div style="display: flex; gap: 12px"><span style="flex: none; width: 26px; height: 26px; border-radius: 50%; background: #16A34A; color: #FFFFFF; font-size: 12px; font-weight: 700; display: flex; align-items: center; justify-content: center">1</span><div><div style="font-size: 13px; font-weight: 600; color: #0F1B3D">Kritische Lücke schließen</div><div style="font-size: 12px; line-height: 1.45; color: #475467; margin-top: 2px">Schritt-für-Schritt-Anleitung steht im Bericht.</div></div></div>
-<div style="display: flex; gap: 12px"><span style="flex: none; width: 26px; height: 26px; border-radius: 50%; background: #16A34A; color: #FFFFFF; font-size: 12px; font-weight: 700; display: flex; align-items: center; justify-content: center">2</span><div><div style="font-size: 13px; font-weight: 600; color: #0F1B3D">Übrige Fixes umsetzen</div><div style="font-size: 12px; line-height: 1.45; color: #475467; margin-top: 2px">Selbst oder mit deinem KI-Tool.</div></div></div>
-<div style="display: flex; gap: 12px"><span style="flex: none; width: 26px; height: 26px; border-radius: 50%; background: #16A34A; color: #FFFFFF; font-size: 12px; font-weight: 700; display: flex; align-items: center; justify-content: center">3</span><div><div style="font-size: 13px; font-weight: 600; color: #0F1B3D">Nachtest anfordern</div><div style="font-size: 12px; line-height: 1.45; color: #475467; margin-top: 2px">Holger prüft, ob jetzt alles dicht ist.</div></div></div>
-</div>
-</div>
-</div>
-<p style="margin: 14px 0 0; text-align: center; font-size: 13px; color: #667085">Beispielansicht. Ist deine App sauber, sagen wir dir das – wir erfinden keine Probleme.</p>
-</div>
-</section>
-
-<section id="ueber-uns" style="background: #F5F8FC; padding: 88px 0">
-<div class="w">
-<div style="text-align: center; max-width: 720px; margin: 0 auto">
-<h2 class="hd" style="margin: 0; font-size: clamp(30px, 3.4vw, 40px); font-weight: 800">Über uns</h2>
-<p style="margin: 10px 0 0; font-size: 17px; line-height: 1.6; color: #475467">Zwei Leute, eine klare Aufteilung: Holger prüft deine App. Harry sorgt dafür, dass du verstehst, was zu tun ist.</p>
-</div>
-<div style="display: flex; flex-wrap: wrap; gap: 20px; margin-top: 44px">
-<div style="flex: 1 1 460px; min-width: 0; background: #FFFFFF; border: 1px solid #E4E7EC; border-radius: 16px; padding: 32px; display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start">
-<div class="hd" style="flex: none; width: 96px; height: 96px; border-radius: 50%; background: #EFF4FF; color: #2563EB; font-size: 30px; font-weight: 800; display: flex; align-items: center; justify-content: center">HH</div>
-<div style="flex: 1 1 260px; min-width: 0">
-<h3 class="hd" style="margin: 0; font-size: 22px; font-weight: 800">Holger Hoppen</h3>
-<p style="margin: 4px 0 0; font-size: 14px; font-weight: 600; color: #15803D">Security-Experte · Dein Prüfer</p>
-<p style="margin: 14px 0 0; font-size: 15px; line-height: 1.6; color: #475467">Holger war 18 Jahre beim BSI, dem Bundesamt für Sicherheit in der Informationstechnik. Danach ging es in die Konzern-Security. Heute prüft er bei zweitblick jede App persönlich und gibt jedes Urteil selbst frei.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px">
-<span style="font-size: 13px; font-weight: 600; color: #0F1B3D; background: #F2F4F7; border-radius: 999px; padding: 6px 12px">18 Jahre BSI</span>
-<span style="font-size: 13px; font-weight: 600; color: #0F1B3D; background: #F2F4F7; border-radius: 999px; padding: 6px 12px">Konzern-Security</span>
-<span style="font-size: 13px; font-weight: 600; color: #0F1B3D; background: #F2F4F7; border-radius: 999px; padding: 6px 12px">Fachautor</span>
-<span style="font-size: 13px; font-weight: 600; color: #0F1B3D; background: #F2F4F7; border-radius: 999px; padding: 6px 12px">Open Source</span>
-</div>
-<a href="https://www.linkedin.com/in/holger-hoppen-5b8b564b/" style="display: inline-flex; align-items: center; gap: 6px; min-height: 44px; margin-top: 8px; font-size: 15px; font-weight: 600; color: #15803D; text-decoration: none">Profil auf LinkedIn <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a>
-</div>
-</div>
-<div style="flex: 1 1 460px; min-width: 0; background: #FFFFFF; border: 1px solid #E4E7EC; border-radius: 16px; padding: 32px; display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start">
-<div class="hd" style="flex: none; width: 96px; height: 96px; border-radius: 50%; background: #ECFDF3; color: #15803D; font-size: 30px; font-weight: 800; display: flex; align-items: center; justify-content: center">HP</div>
-<div style="flex: 1 1 260px; min-width: 0">
-<h3 class="hd" style="margin: 0; font-size: 22px; font-weight: 800">Harry Polat</h3>
-<p style="margin: 4px 0 0; font-size: 14px; font-weight: 600; color: #15803D">Kunden &amp; Vertrieb · Dein Ansprechpartner</p>
-<p style="margin: 14px 0 0; font-size: 15px; line-height: 1.6; color: #475467">Harry ist selbst Gründer und baut Websites und digitale Produkte für Unternehmen. Er kennt die Seite der Gründer und sorgt dafür, dass du vom ersten Klick bis zum Bericht weißt, woran du bist.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px">
-<span style="font-size: 13px; font-weight: 600; color: #0F1B3D; background: #F2F4F7; border-radius: 999px; padding: 6px 12px">Gründer</span>
-<span style="font-size: 13px; font-weight: 600; color: #0F1B3D; background: #F2F4F7; border-radius: 999px; padding: 6px 12px">Websites &amp; Produkte</span>
-<span style="font-size: 13px; font-weight: 600; color: #0F1B3D; background: #F2F4F7; border-radius: 999px; padding: 6px 12px">Klartext statt Fachchinesisch</span>
-</div>
-<a href="#kontakt" style="display: inline-flex; align-items: center; gap: 6px; min-height: 44px; margin-top: 8px; font-size: 15px; font-weight: 600; color: #15803D; text-decoration: none">Kontakt aufnehmen <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a>
-</div>
-</div>
-</div>
-<p class="hd" style="margin: 40px 0 0; text-align: center; font-size: 22px; font-weight: 700; color: #0F1B3D">KI hat das Bauen leicht gemacht. <span style="color: #15803D">Das Absichern nicht.</span></p>
-</div>
-</section>
-
-<section id="faq" style="padding: 88px 0">
-<div class="w">
-<div style="text-align: center">
-<h2 class="hd" style="margin: 0; font-size: clamp(30px, 3.4vw, 40px); font-weight: 800">Häufige Fragen</h2>
-<p style="margin: 10px 0 0; font-size: 17px; color: #475467">Kurz und klar beantwortet.</p>
-</div>
-<div style="display: flex; flex-wrap: wrap; gap: 14px; margin-top: 36px">
-<div style="flex: 1 1 440px; min-width: 0; border: 1px solid #E4E7EC; border-radius: 12px; padding: 16px 20px; display: flex; gap: 16px; align-items: center"><div style="flex: 1 1 auto; min-width: 0"><h3 style="margin: 0; font-size: 15px; font-weight: 600; color: #0F1B3D">Bekomme ich ein Zertifikat?</h3><p style="margin: 4px 0 0; font-size: 14px; line-height: 1.5; color: #475467">Nein, bewusst nicht. Du bekommst ein klares Urteil und einen datierten Prüfbericht.</p></div><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#475467" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="m6 9 6 6 6-6"></path></svg></div>
-<div style="flex: 1 1 440px; min-width: 0; border: 1px solid #E4E7EC; border-radius: 12px; padding: 16px 20px; display: flex; gap: 16px; align-items: center"><div style="flex: 1 1 auto; min-width: 0"><h3 style="margin: 0; font-size: 15px; font-weight: 600; color: #0F1B3D">Brauche ich ein Konto?</h3><p style="margin: 4px 0 0; font-size: 14px; line-height: 1.5; color: #475467">Nein. Du bezahlst online und bekommst deinen Zugangslink per E-Mail.</p></div><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#475467" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="m6 9 6 6 6-6"></path></svg></div>
-<div style="flex: 1 1 440px; min-width: 0; border: 1px solid #E4E7EC; border-radius: 12px; padding: 16px 20px; display: flex; gap: 16px; align-items: center"><div style="flex: 1 1 auto; min-width: 0"><h3 style="margin: 0; font-size: 15px; font-weight: 600; color: #0F1B3D">Behebt ihr die Lücken auch?</h3><p style="margin: 4px 0 0; font-size: 14px; line-height: 1.5; color: #475467">Wir prüfen und erklären. Zu jeder Lücke gibt es eine klare Anleitung.</p></div><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#475467" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="m6 9 6 6 6-6"></path></svg></div>
-<div style="flex: 1 1 440px; min-width: 0; border: 1px solid #E4E7EC; border-radius: 12px; padding: 16px 20px; display: flex; gap: 16px; align-items: center"><div style="flex: 1 1 auto; min-width: 0"><h3 style="margin: 0; font-size: 15px; font-weight: 600; color: #0F1B3D">Ist mein Code bei euch sicher?</h3><p style="margin: 4px 0 0; font-size: 14px; line-height: 1.5; color: #475467">Geheimhaltung auf Wunsch, nur Lesezugriff, Löschung nach Abschluss.</p></div><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#475467" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="m6 9 6 6 6-6"></path></svg></div>
-<div style="flex: 1 1 440px; min-width: 0; border: 1px solid #E4E7EC; border-radius: 12px; padding: 16px 20px; display: flex; gap: 16px; align-items: center"><div style="flex: 1 1 auto; min-width: 0"><h3 style="margin: 0; font-size: 15px; font-weight: 600; color: #0F1B3D">Mit welchem Tool muss die App gebaut sein?</h3><p style="margin: 4px 0 0; font-size: 14px; line-height: 1.5; color: #475467">Egal. Wir prüfen das Ergebnis, nicht das Werkzeug.</p></div><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#475467" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="m6 9 6 6 6-6"></path></svg></div>
-<div style="flex: 1 1 440px; min-width: 0; border: 1px solid #E4E7EC; border-radius: 12px; padding: 16px 20px; display: flex; gap: 16px; align-items: center"><div style="flex: 1 1 auto; min-width: 0"><h3 style="margin: 0; font-size: 15px; font-weight: 600; color: #0F1B3D">Geht das auch auf Englisch?</h3><p style="margin: 4px 0 0; font-size: 14px; line-height: 1.5; color: #475467">Ja. Urteil und Bericht gibt es auf Deutsch oder Englisch.</p></div><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#475467" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="m6 9 6 6 6-6"></path></svg></div>
+<div style="flex: 2 1 560px; min-width: 0; border-top: 1px solid #E6E8EB">
+<details open style="border-bottom: 1px solid #E6E8EB"><summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; min-height: 64px; font-size: 17px; font-weight: 600; color: #0B1B2B">Bekomme ich ein Zertifikat?<svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#5B6673" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="m6 9 6 6 6-6"></path></svg></summary><p style="margin: 0 0 22px; font-size: 16px; line-height: 1.65">Nein. Niemand kann seriös garantieren, dass eine App sicher ist. Du bekommst ein Urteil und einen datierten Prüfbericht, der zeigt, was geprüft wurde und was du behoben hast. Den kannst du Kunden und Investoren zeigen.</p></details>
+<details style="border-bottom: 1px solid #E6E8EB"><summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; min-height: 64px; font-size: 17px; font-weight: 600; color: #0B1B2B">Brauche ich ein Konto?<svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#5B6673" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="m6 9 6 6 6-6"></path></svg></summary><p style="margin: 0 0 22px; font-size: 16px; line-height: 1.65">Nein. Du buchst online und bekommst einen persönlichen Zugangslink per E-Mail. Darüber siehst du den Stand der Prüfung und später dein Ergebnis.</p></details>
+<details style="border-bottom: 1px solid #E6E8EB"><summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; min-height: 64px; font-size: 17px; font-weight: 600; color: #0B1B2B">Behebst du die Lücken auch?<svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#5B6673" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="m6 9 6 6 6-6"></path></svg></summary><p style="margin: 0 0 22px; font-size: 16px; line-height: 1.65">Ich prüfe und erkläre. Zu jedem Befund bekommst du eine Anleitung, die du selbst umsetzen oder deinem KI-Tool geben kannst. Im Audit prüfe ich deine Fixes danach noch einmal.</p></details>
+<details style="border-bottom: 1px solid #E6E8EB"><summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; min-height: 64px; font-size: 17px; font-weight: 600; color: #0B1B2B">Ist mein Code bei dir sicher?<svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#5B6673" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="m6 9 6 6 6-6"></path></svg></summary><p style="margin: 0 0 22px; font-size: 16px; line-height: 1.65">Auf Wunsch unterschreibe ich vorher eine Geheimhaltungsvereinbarung. Ich arbeite nur mit Lesezugriff und lösche nach Abschluss alle Daten.</p></details>
+<details style="border-bottom: 1px solid #E6E8EB"><summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; min-height: 64px; font-size: 17px; font-weight: 600; color: #0B1B2B">Mit welchem Tool muss die App gebaut sein?<svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#5B6673" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="m6 9 6 6 6-6"></path></svg></summary><p style="margin: 0 0 22px; font-size: 16px; line-height: 1.65">Das ist egal. Ob Lovable, Cursor, Bolt, Replit oder Claude Code: Ich prüfe das Ergebnis.</p></details>
+<details style="border-bottom: 1px solid #E6E8EB"><summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; min-height: 64px; font-size: 17px; font-weight: 600; color: #0B1B2B">Geht das auch auf Englisch?<svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#5B6673" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="m6 9 6 6 6-6"></path></svg></summary><p style="margin: 0 0 22px; font-size: 16px; line-height: 1.65">Ja. Gespräch und Bericht gibt es auf Deutsch oder Englisch.</p></details>
 </div>
 </div>
 </section>
 
-<section id="kontakt" style="background: #ECFDF3; padding: 48px 0">
-<div class="w" style="display: flex; flex-wrap: wrap; gap: 24px 40px; align-items: center; justify-content: space-between">
-<div style="flex: 1 1 480px; min-width: 0">
-<h2 class="hd" style="margin: 0; font-size: clamp(26px, 2.8vw, 34px); line-height: 1.2; font-weight: 800">Lieber 990 € für Klarheit<br>als ein Datenleck nach dem Launch.</h2>
-<p style="margin: 10px 0 0; font-size: 16px; color: #344054">Hol dir ein ehrliches Urteil für deine App.</p>
+<section id="kontakt" style="background: #0B1B2B; color: #C5CED8; padding: 96px 0">
+<div class="w" style="display: flex; flex-wrap: wrap; gap: 32px 48px; align-items: flex-end; justify-content: space-between">
+<div style="flex: 1 1 560px; min-width: 0">
+<h2 class="hd" style="margin: 0; color: #FFFFFF; font-size: clamp(32px, 3.6vw, 46px); line-height: 1.1; font-weight: 700; text-wrap: balance">Lass deine App prüfen, bevor sie online geht.</h2>
+<p style="margin: 18px 0 0; font-size: 18px; line-height: 1.65; max-width: 580px">Der Quick-Check kostet 990 € und dauert drei Werktage. Gehst du danach ins Audit, rechne ich den Betrag voll an.</p>
 </div>
 <div style="display: flex; gap: 14px; flex-wrap: wrap">
-<a href="#preise" style="background: #15803D; color: #FFFFFF; text-decoration: none; padding: 0 26px; min-height: 54px; border-radius: 10px; font-weight: 600; font-size: 16px; display: inline-flex; align-items: center; gap: 10px">Mit Quick-Check starten <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a>
-<a href="#ablauf" style="background: #FFFFFF; border: 1.5px solid #15803D; color: #15803D; text-decoration: none; padding: 0 26px; min-height: 54px; border-radius: 10px; font-weight: 600; font-size: 16px; display: inline-flex; align-items: center; box-sizing: border-box">Mehr erfahren</a>
+<a href="#preise" style="background: #0F7A4E; color: #FFFFFF; text-decoration: none; padding: 0 26px; min-height: 54px; border-radius: 8px; font-weight: 600; font-size: 16px; display: inline-flex; align-items: center">Quick-Check buchen</a>
+<a href="#" style="border: 1.5px solid #3A4B5E; color: #FFFFFF; text-decoration: none; padding: 0 26px; min-height: 54px; border-radius: 8px; font-weight: 600; font-size: 16px; display: inline-flex; align-items: center">Frage stellen</a>
 </div>
 </div>
 </section>
 
-<footer style="border-top: 1px solid #EEF0F4; padding: 20px 0">
-<div class="w" style="display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; font-size: 14px; color: #475467">
-<div style="display: flex; align-items: center; gap: 16px; flex-wrap: wrap">
-<span class="hd" style="font-size: 18px; font-weight: 800">zweit<span style="color: #16A34A">blick</span></span>
-<span>Ehrliche Sicherheitsprüfung für KI-gebaute Apps.</span>
-</div>
+<footer style="background: #0B1B2B; border-top: 1px solid #1F3348; padding: 22px 0">
+<div class="w" style="display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; font-size: 14px; color: #8FA0B3">
+<span>zweitblick ist ein Angebot von Holger Hoppen.</span>
 <div style="display: flex; gap: 24px; flex-wrap: wrap">
-<a href="#" style="color: #475467; text-decoration: none; min-height: 44px; display: inline-flex; align-items: center">Impressum</a>
-<a href="#" style="color: #475467; text-decoration: none; min-height: 44px; display: inline-flex; align-items: center">Datenschutz</a>
-<a href="#kontakt" style="color: #475467; text-decoration: none; min-height: 44px; display: inline-flex; align-items: center">Kontakt</a>
+<a href="#" style="color: #8FA0B3; text-decoration: none; min-height: 44px; display: inline-flex; align-items: center">Impressum</a>
+<a href="#" style="color: #8FA0B3; text-decoration: none; min-height: 44px; display: inline-flex; align-items: center">Datenschutz</a>
+<a href="#kontakt" style="color: #8FA0B3; text-decoration: none; min-height: 44px; display: inline-flex; align-items: center">Kontakt</a>
 </div>
 </div>
 </footer>
