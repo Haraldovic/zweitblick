@@ -27,7 +27,7 @@ summary{list-style:none;cursor:pointer}
 summary::-webkit-details-marker{display:none}
 .pl{transition:transform .2s}
 details[open] .pl{transform:rotate(45deg)}
-@media (max-width: 760px){.nl{display:none !important}}
+@media (max-width: 760px){.nl,.hide-m{display:none !important}.sec{padding-top:72px !important;padding-bottom:72px !important}.hero{padding-top:36px !important;padding-bottom:56px !important}.cta a{flex:1 1 100%;justify-content:center}.hcta{padding:0 14px !important;min-height:42px !important;font-size:14px}.panel{padding:20px 16px 18px !important}.codewin{margin-right:0 !important}.code{font-size:11px !important}.rcard{margin-top:-44px !important;width:calc(100% - 12px) !important;padding:18px !important}.stamp{width:76px !important;height:76px !important;right:-6px !important;top:-30px !important}}
 </style>
 <style>html{scroll-behavior:smooth}</style>
 </head>
@@ -35,80 +35,81 @@ details[open] .pl{transform:rotate(45deg)}
 <div style="font-family: Inter, system-ui, sans-serif; color: #3B4754; background: #FFFFFF">
 
 <header style="position: relative; z-index: 2; background: #FFFFFF; border-bottom: 1px solid #E6E8EB">
-<div class="w" style="display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; padding-top: 16px; padding-bottom: 16px">
+<div class="w" style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 16px; padding-bottom: 16px">
 <a href="#top" style="display: inline-flex; align-items: center; gap: 10px; text-decoration: none">
 <span style="width: 36px; height: 36px; border-radius: 10px; background: #0B1B2B; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke="#FFFFFF"></path><path d="m9 12 2 2 4-4" stroke="#5EE0A0"></path></svg></span>
 <span class="hd" style="font-size: 23px; font-weight: 700">zweitblick</span>
 </a>
-<nav style="display: flex; gap: 32px; flex-wrap: wrap; align-items: center; font-size: 15px; font-weight: 500">
+<nav style="display: flex; gap: 32px; align-items: center; font-size: 15px; font-weight: 500">
 <a class="nl" href="#ablauf" style="color: #0B1B2B; text-decoration: none">Ablauf</a>
 <a class="nl" href="#urteil" style="color: #0B1B2B; text-decoration: none">Ergebnis</a>
 <a class="nl" href="#preise" style="color: #0B1B2B; text-decoration: none">Preise</a>
 <a class="nl" href="#ueber-mich" style="color: #0B1B2B; text-decoration: none">Über mich</a>
 <a class="nl" href="#faq" style="color: #0B1B2B; text-decoration: none">FAQ</a>
-<a href="#preise" style="background: #0F7A4E; color: #FFFFFF; text-decoration: none; padding: 0 20px; min-height: 46px; border-radius: 10px; font-weight: 600; display: inline-flex; align-items: center; gap: 8px">Prüfung buchen<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a>
+<a class="hcta" href="#preise" style="background: #0F7A4E; color: #FFFFFF; text-decoration: none; padding: 0 20px; min-height: 46px; border-radius: 10px; font-weight: 600; display: inline-flex; align-items: center; gap: 8px; white-space: nowrap">Prüfung buchen<svg class="nl" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a>
 </nav>
 </div>
 </header>
 
-<section id="top" class="dots" style="position: relative; overflow: hidden; padding: 84px 0 96px; border-bottom: 1px solid #E6E8EB">
-<div class="w" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(500px, 100%), 1fr)); gap: 64px; align-items: center">
-<div style="min-width: 0; background: #FFFFFF; box-shadow: 0 0 0 40px #FFFFFF; border-radius: 4px">
-<div style="display: flex; align-items: center; gap: 10px; color: #0F7A4E"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><path d="m9 12 2 2 4-4"></path></svg><span class="lbl">Sicherheitsprüfung für KI-gebaute Apps</span></div>
-<h1 class="hd" style="margin: 22px 0 0; font-size: clamp(38px, 4.2vw, 58px); line-height: 1.05; font-weight: 700; text-wrap: balance">Ich prüfe deine <span style="white-space: nowrap">KI-App,</span> bevor echte Nutzer kommen.</h1>
-<p style="margin: 26px 0 0; font-size: 19px; line-height: 1.65; max-width: 560px; text-wrap: pretty">Mit Lovable, Cursor oder Bolt steht eine App in wenigen Tagen. Ob Logins, Kundendaten und Zahlungen dabei sicher sind, prüfen diese Tools nicht. Genau das mache ich, bevor deine App live geht.</p>
-<div style="display: flex; gap: 14px; flex-wrap: wrap; margin-top: 36px">
+<section id="top" class="hero" style="padding: 80px 0 88px; overflow: hidden">
+<div class="w" style="display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
+<div style="flex: 1 1 540px; min-width: 0">
+<div style="display: inline-flex; align-items: center; gap: 10px; color: #0F7A4E"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><path d="m9 12 2 2 4-4"></path></svg><span class="lbl">Sicherheitscheck für KI-Apps</span></div>
+<h1 class="hd" style="margin: 20px 0 0; font-size: clamp(36px, 4.2vw, 58px); line-height: 1.06; font-weight: 700; text-wrap: balance">Ich prüfe deine <span style="white-space: nowrap">KI-App,</span> bevor echte Nutzer kommen.</h1>
+<p style="margin: 24px 0 0; font-size: 19px; line-height: 1.65; max-width: 560px; text-wrap: pretty">Mit Lovable, Cursor oder Bolt steht eine App in wenigen Tagen. Ob Logins, Kundendaten und Zahlungen dabei sicher sind, prüfen diese Tools nicht. Genau das mache ich, bevor deine App live geht.</p>
+<div class="cta" style="display: flex; gap: 12px; flex-wrap: wrap; margin-top: 34px">
 <a href="#preise" style="background: #0F7A4E; color: #FFFFFF; text-decoration: none; padding: 0 26px; min-height: 56px; border-radius: 10px; font-weight: 600; font-size: 16px; display: inline-flex; align-items: center; gap: 10px; box-shadow: 0 8px 20px rgba(15,122,78,0.25)">Quick-Check buchen · 990 €<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a>
 <a href="#ablauf" style="background: #FFFFFF; border: 1.5px solid #CDD2D8; color: #0B1B2B; text-decoration: none; padding: 0 24px; min-height: 56px; border-radius: 10px; font-weight: 600; font-size: 16px; display: inline-flex; align-items: center">So läuft die Prüfung ab</a>
 </div>
-<a href="#ueber-mich" style="display: flex; align-items: center; gap: 14px; margin-top: 40px; padding-top: 28px; border-top: 1px solid #E6E8EB; text-decoration: none; max-width: 560px">
+<a href="#ueber-mich" style="display: flex; align-items: center; gap: 14px; margin-top: 36px; padding-top: 26px; border-top: 1px solid #E6E8EB; text-decoration: none; max-width: 560px">
 <img src="https://images.unsplash.com/photo-1562569633-622303bafef5?auto=format&amp;fit=crop&amp;q=80&amp;w=120&amp;h=120" alt="" style="flex: none; width: 52px; height: 52px; border-radius: 50%; object-fit: cover; background: #0B1B2B; box-shadow: 0 0 0 4px #E7F3EC">
 <span style="font-size: 15px; line-height: 1.5; color: #5B6673"><strong style="color: #0B1B2B; font-weight: 600">Holger Hoppen</strong>, Gründer von zweitblick<br>18 Jahre BSI, zuletzt Leiter von drei Referaten</span>
 </a>
 </div>
 
-<div style="min-width: 0; position: relative; padding: 0 0 8px">
-<div style="background: #0F1E2E; border-radius: 16px; box-shadow: 0 30px 60px rgba(11,27,43,0.22); overflow: hidden; margin-right: 56px">
-<div style="display: flex; align-items: center; gap: 8px; padding: 14px 18px; border-bottom: 1px solid #1F3348">
+<div style="flex: 1 1 440px; min-width: 0">
+<div class="dots panel" style="position: relative; background-color: #F5F7F8; border: 1px solid #E6E8EB; border-radius: 24px; padding: 32px 28px 28px; overflow: hidden">
+<div class="codewin" style="background: #0F1E2E; border-radius: 14px; box-shadow: 0 24px 48px rgba(11,27,43,0.22); overflow: hidden; margin-right: 48px">
+<div style="display: flex; align-items: center; gap: 8px; padding: 13px 16px; border-bottom: 1px solid #1F3348">
 <span style="width: 10px; height: 10px; border-radius: 50%; background: #2B3F55"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: #2B3F55"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: #2B3F55"></span>
-<span class="mono" style="margin-left: 10px; font-size: 12px; color: #8FA0B3">app/api/orders/route.ts</span>
+<span class="mono" style="margin-left: 10px; font-size: 12px; color: #8FA0B3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">app/api/orders/route.ts</span>
 </div>
-<div class="mono" style="padding: 16px 0 24px; font-size: 13px; line-height: 1.9; color: #C5CED8; white-space: nowrap">
-<div style="display: flex; padding: 0 18px"><span style="width: 34px; color: #4A5E73">14</span><span><span style="color: #C792EA">export async function</span> <span style="color: #82AAFF">GET</span>(req) {</span></div>
-<div style="display: flex; padding: 0 18px"><span style="width: 34px; color: #4A5E73">15</span><span>&#160;&#160;<span style="color: #C792EA">const</span> id = req.query.id</span></div>
-<div style="display: flex; padding: 0 18px; background: rgba(240,68,56,0.16); box-shadow: inset 3px 0 0 #F04438"><span style="width: 34px; color: #F97066">16</span><span>&#160;&#160;<span style="color: #C792EA">const</span> data = <span style="color: #C792EA">await</span> db.<span style="color: #82AAFF">find</span>(id)</span></div>
-<div style="display: flex; padding: 0 18px"><span style="width: 34px; color: #4A5E73">17</span><span>&#160;&#160;<span style="color: #C792EA">return</span> Response.<span style="color: #82AAFF">json</span>(data)</span></div>
-<div style="display: flex; padding: 0 18px"><span style="width: 34px; color: #4A5E73">18</span><span>}</span></div>
-<div style="display: flex; padding: 0 18px"><span style="width: 34px; color: #4A5E73">19</span><span></span></div>
-<div style="display: flex; padding: 0 18px"><span style="width: 34px; color: #4A5E73">20</span><span><span style="color: #C792EA">export async function</span> <span style="color: #82AAFF">POST</span>(req) {</span></div>
-<div style="display: flex; padding: 0 18px"><span style="width: 34px; color: #4A5E73">21</span><span>&#160;&#160;<span style="color: #637A91">// …</span></span></div>
+<div class="mono code" style="padding: 14px 0 22px; font-size: 13px; line-height: 1.9; color: #C5CED8; white-space: nowrap">
+<div style="display: flex; padding: 0 16px"><span style="flex: none; width: 30px; color: #4A5E73">14</span><span><span style="color: #C792EA">export async function</span> <span style="color: #82AAFF">GET</span>(req) {</span></div>
+<div style="display: flex; padding: 0 16px"><span style="flex: none; width: 30px; color: #4A5E73">15</span><span>&#160;&#160;<span style="color: #C792EA">const</span> id = req.query.id</span></div>
+<div style="display: flex; padding: 0 16px; background: rgba(240,68,56,0.16); box-shadow: inset 3px 0 0 #F04438"><span style="flex: none; width: 30px; color: #F97066">16</span><span>&#160;&#160;<span style="color: #C792EA">const</span> data = db.<span style="color: #82AAFF">find</span>(id)</span></div>
+<div style="display: flex; padding: 0 16px"><span style="flex: none; width: 30px; color: #4A5E73">17</span><span>&#160;&#160;<span style="color: #C792EA">return</span> Response.<span style="color: #82AAFF">json</span>(data)</span></div>
+<div style="display: flex; padding: 0 16px"><span style="flex: none; width: 30px; color: #4A5E73">18</span><span>}</span></div>
+<div style="display: flex; padding: 0 16px"><span style="flex: none; width: 30px; color: #4A5E73">19</span><span></span></div>
+<div style="display: flex; padding: 0 16px"><span style="flex: none; width: 30px; color: #4A5E73">20</span><span><span style="color: #C792EA">export async function</span> <span style="color: #82AAFF">POST</span>(req) {</span></div>
 </div>
-<div class="nl" style="position: absolute; right: 72px; top: 112px; display: flex; align-items: center; gap: 8px; background: #F04438; color: #FFFFFF; border-radius: 8px; padding: 6px 10px; font-size: 12px; font-weight: 600; box-shadow: 0 6px 16px rgba(240,68,56,0.35)"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9v4"></path><path d="M12 17h.01"></path><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"></path></svg>Befund 1 · kritisch</div>
 </div>
+<div class="nl" style="position: absolute; right: 22px; top: 134px; display: flex; align-items: center; gap: 8px; background: #F04438; color: #FFFFFF; border-radius: 8px; padding: 6px 10px; font-size: 12px; font-weight: 600; box-shadow: 0 6px 16px rgba(240,68,56,0.35)"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9v4"></path><path d="M12 17h.01"></path><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"></path></svg>Befund 1 · kritisch</div>
 
-<div style="position: relative; margin: -86px 0 0 auto; width: min(390px, 92%); background: #FFFFFF; border: 1px solid #E6E8EB; border-radius: 16px; padding: 26px; box-shadow: 0 30px 60px rgba(11,27,43,0.16)">
+<div class="rcard" style="position: relative; margin: -70px 0 0 auto; width: min(360px, 90%); background: #FFFFFF; border: 1px solid #E6E8EB; border-radius: 16px; padding: 24px; box-shadow: 0 24px 48px rgba(11,27,43,0.16)">
 <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px">
 <span style="display: inline-flex; align-items: center; gap: 8px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0B1B2B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path><path d="M16 13H8"></path><path d="M16 17H8"></path></svg><span class="lbl" style="color: #0B1B2B">Prüfbericht</span></span>
 <span style="font-size: 12px; color: #5B6673">Beispiel</span>
 </div>
-<div style="display: flex; align-items: center; gap: 14px; margin-top: 18px">
+<div style="display: flex; align-items: center; gap: 14px; margin-top: 16px">
 <span style="flex: none; width: 46px; height: 46px; border-radius: 12px; background: #FEF4E2; display: flex; align-items: center; justify-content: center"><span style="width: 16px; height: 16px; border-radius: 4px; background: #F5A524"></span></span>
 <div><div style="font-size: 12px; color: #5B6673">Urteil</div><div class="hd" style="font-size: 30px; font-weight: 700; line-height: 1.1">FIX</div></div>
 <div style="margin-left: auto; text-align: right; font-size: 12px; line-height: 1.5; color: #5B6673">shop.meine-app.de<br>12.11.2026</div>
 </div>
-<div style="display: flex; gap: 8px; margin-top: 18px; font-size: 13px">
+<div style="display: flex; gap: 8px; margin-top: 16px; font-size: 13px">
 <div style="flex: 1 1 0; background: #FDECEC; border-radius: 8px; padding: 10px 12px"><div class="hd" style="font-size: 20px; font-weight: 700; color: #B42318">1</div><div style="color: #7A271A">kritisch</div></div>
 <div style="flex: 1 1 0; background: #FEF4E2; border-radius: 8px; padding: 10px 12px"><div class="hd" style="font-size: 20px; font-weight: 700; color: #93370D">2</div><div style="color: #7A2E0E">hoch</div></div>
 <div style="flex: 1 1 0; background: #F1F3F5; border-radius: 8px; padding: 10px 12px"><div class="hd" style="font-size: 20px; font-weight: 700; color: #344054">4</div><div style="color: #344054">gering</div></div>
 </div>
-<div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 12px; margin-top: 18px; padding-top: 16px; border-top: 1px solid #E6E8EB">
+<div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 12px; margin-top: 16px; padding-top: 14px; border-top: 1px solid #E6E8EB">
 <div style="font-size: 12px; line-height: 1.5; color: #5B6673">Geprüft und freigegeben</div>
 <div style="font-family: Caveat, cursive; font-size: 28px; font-weight: 600; color: #0B1B2B; line-height: 1; white-space: nowrap; transform: rotate(-4deg)">H. Hoppen</div>
 </div>
-<div aria-hidden="true" style="position: absolute; right: -26px; top: -40px; width: 104px; height: 104px; border-radius: 50%; border: 2px solid #0F7A4E; background: #FFFFFF; color: #0F7A4E; display: flex; flex-direction: column; align-items: center; justify-content: center; transform: rotate(-12deg); box-shadow: 0 0 0 5px #FFFFFF, 0 0 0 6px #B9DCC9">
-<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg>
-<span class="lbl" style="font-size: 10px; margin-top: 4px">Manuell</span>
-<span class="lbl" style="font-size: 10px">geprüft</span>
+<div class="stamp" aria-hidden="true" style="position: absolute; right: -14px; top: -44px; width: 96px; height: 96px; border-radius: 50%; border: 2px solid #0F7A4E; background: #FFFFFF; color: #0F7A4E; display: flex; flex-direction: column; align-items: center; justify-content: center; transform: rotate(-12deg); box-shadow: 0 0 0 5px #FFFFFF, 0 0 0 6px #B9DCC9">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg>
+<span class="lbl" style="font-size: 9px; margin-top: 3px">Manuell</span>
+<span class="lbl" style="font-size: 9px">geprüft</span>
+</div>
 </div>
 </div>
 </div>
@@ -133,13 +134,13 @@ details[open] .pl{transform:rotate(45deg)}
 </div>
 </section>
 
-<section id="risiken" class="dots-d" style="background-color: #0B1B2B; color: #C5CED8; padding: 112px 0">
+<section id="risiken" class="dots-d sec" style="background-color: #0B1B2B; color: #C5CED8; padding: 112px 0">
 <div class="w">
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(460px, 100%), 1fr)); gap: 64px; align-items: center">
 <div style="min-width: 0">
 <span class="lbl" style="color: #F97066">Das Risiko</span>
 <h2 class="hd" style="margin: 18px 0 0; color: #FFFFFF; font-size: clamp(34px, 3.8vw, 52px); line-height: 1.08; font-weight: 700; text-wrap: balance">Was nach einem Angriff auf dich zukommt</h2>
-<p style="margin: 24px 0 0; font-size: 18px; line-height: 1.7; max-width: 520px; text-wrap: pretty">Die meisten Lücken in KI-gebauten Apps sind schnell gefunden, auch von Leuten, die nichts Gutes vorhaben. Fällt so eine Lücke erst nach dem Launch auf, kann der nächste Morgen aussehen wie rechts.</p>
+<p style="margin: 24px 0 0; font-size: 18px; line-height: 1.7; max-width: 520px; text-wrap: pretty">Die meisten Lücken in KI-gebauten Apps sind schnell gefunden, auch von Leuten, die nichts Gutes vorhaben. Fällt so eine Lücke erst nach dem Launch auf, kann der nächste Morgen so aussehen.</p>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr)); gap: 14px; margin-top: 40px">
 <div style="background: #12263A; border: 1px solid #1F3348; border-radius: 14px; padding: 22px"><div class="hd" style="color: #FFFFFF; font-size: 40px; font-weight: 700; line-height: 1">72 Std.</div><div style="font-size: 14px; line-height: 1.5; margin-top: 10px">hast du laut DSGVO, um eine Datenpanne der Behörde zu melden.</div></div>
 <div style="background: #12263A; border: 1px solid #1F3348; border-radius: 14px; padding: 22px"><div class="hd" style="color: #FFFFFF; font-size: 40px; font-weight: 700; line-height: 1">20 Mio. €</div><div style="font-size: 14px; line-height: 1.5; margin-top: 10px">oder 4 % vom Jahresumsatz kann ein Bußgeld höchstens betragen.</div></div>
@@ -181,7 +182,7 @@ details[open] .pl{transform:rotate(45deg)}
 </div>
 </section>
 
-<section id="ablauf" style="padding: 112px 0">
+<section id="ablauf" class="sec" style="padding: 112px 0">
 <div class="w">
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 20px 48px">
 <div style="max-width: 640px"><span class="lbl" style="color: #0F7A4E">Der Ablauf</span><h2 class="hd" style="margin: 16px 0 0; font-size: clamp(34px, 3.8vw, 50px); line-height: 1.08; font-weight: 700">So läuft eine Prüfung ab</h2></div>
@@ -228,7 +229,7 @@ details[open] .pl{transform:rotate(45deg)}
 </div>
 </section>
 
-<section id="urteil" style="background: #F5F7F8; padding: 112px 0; border-top: 1px solid #E6E8EB; border-bottom: 1px solid #E6E8EB">
+<section id="urteil" class="sec" style="background: #F5F7F8; padding: 112px 0; border-top: 1px solid #E6E8EB; border-bottom: 1px solid #E6E8EB">
 <div class="w" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(460px, 100%), 1fr)); gap: 72px; align-items: center">
 <div style="min-width: 0">
 <span class="lbl" style="color: #0F7A4E">Das Ergebnis</span>
@@ -275,7 +276,7 @@ details[open] .pl{transform:rotate(45deg)}
 </div>
 </section>
 
-<section id="preise" style="padding: 112px 0">
+<section id="preise" class="sec" style="padding: 112px 0">
 <div class="w">
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 20px 48px">
 <div style="max-width: 640px"><span class="lbl" style="color: #0F7A4E">Preise</span><h2 class="hd" style="margin: 16px 0 0; font-size: clamp(34px, 3.8vw, 50px); line-height: 1.08; font-weight: 700">Feste Leistung, fester Preis</h2></div>
@@ -326,7 +327,7 @@ details[open] .pl{transform:rotate(45deg)}
 </div>
 </div>
 
-<div style="margin-top: 40px; border: 1px solid #E6E8EB; border-radius: 16px; overflow-x: auto">
+<div class="hide-m" style="margin-top: 40px; border: 1px solid #E6E8EB; border-radius: 16px; overflow-x: auto">
 <table style="width: 100%; min-width: 640px; border-collapse: collapse; font-size: 15px">
 <thead><tr style="background: #F5F7F8; text-align: left"><th style="padding: 16px 22px; font-weight: 600; color: #0B1B2B">Leistung im Vergleich</th><th style="padding: 16px 12px; width: 150px; text-align: center; font-weight: 600; color: #0B1B2B">Quick-Check</th><th style="padding: 16px 12px; width: 150px; text-align: center; font-weight: 600; color: #0B1B2B">Audit</th><th style="padding: 16px 12px; width: 170px; text-align: center; font-weight: 600; color: #0B1B2B">Begleitung</th></tr></thead>
 <tbody>
@@ -344,7 +345,7 @@ details[open] .pl{transform:rotate(45deg)}
 </div>
 </section>
 
-<section id="ueber-mich" style="background: #F5F7F8; padding: 112px 0; border-top: 1px solid #E6E8EB">
+<section id="ueber-mich" class="sec" style="background: #F5F7F8; padding: 112px 0; border-top: 1px solid #E6E8EB">
 <div class="w" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 72px; align-items: start">
 <div style="min-width: 0; position: relative">
 <img src="https://images.unsplash.com/photo-1562569633-622303bafef5?auto=format&amp;fit=crop&amp;q=80&amp;w=960&amp;h=1200" alt="Platzhalterbild: Löwe, Foto von Matthew Kerslake auf Unsplash" loading="lazy" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 20px; background: #E3E7EA">
@@ -377,7 +378,7 @@ details[open] .pl{transform:rotate(45deg)}
 </div>
 </section>
 
-<section id="faq" style="padding: 112px 0">
+<section id="faq" class="sec" style="padding: 112px 0">
 <div class="w" style="display: flex; flex-wrap: wrap; gap: 48px 64px; align-items: flex-start">
 <div style="flex: 1 1 320px; min-width: 0">
 <span class="lbl" style="color: #0F7A4E">FAQ</span>
@@ -401,7 +402,7 @@ details[open] .pl{transform:rotate(45deg)}
 </div>
 </section>
 
-<section id="kontakt" class="dots-d" style="background-color: #0B1B2B; color: #C5CED8; padding: 104px 0">
+<section id="kontakt" class="dots-d sec" style="background-color: #0B1B2B; color: #C5CED8; padding: 104px 0">
 <div class="w" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 56px; align-items: center">
 <div style="min-width: 0">
 <h2 class="hd" style="margin: 0; color: #FFFFFF; font-size: clamp(34px, 3.8vw, 52px); line-height: 1.08; font-weight: 700; text-wrap: balance">Lass deine App prüfen, bevor sie online geht.</h2>
